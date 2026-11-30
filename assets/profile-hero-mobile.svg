@@ -1,20 +1,64 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 292" width="390" height="292" role="img" aria-labelledby="mobile-title mobile-desc">
-  <title id="mobile-title">mac.alvi — Pixels, products &amp; the beautiful game.</title>
-  <desc id="mobile-desc">Static mobile banner with a football tactics motif and software and manufacturing focus.</desc>
-  <defs><linearGradient id="mobile-bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#16283F"/><stop offset="1" stop-color="#0B1624"/></linearGradient><pattern id="mobile-grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0V20H0" fill="none" stroke="#263E5C" stroke-opacity=".4" stroke-width=".6"/></pattern></defs>
-  <rect x=".5" y=".5" width="389" height="291" rx="14" fill="url(#mobile-bg)" stroke="#263E5C"/>
-  <rect x="1" y="1" width="388" height="290" rx="13" fill="url(#mobile-grid)"/>
-  <rect x="24" y=".5" width="78" height="2.5" rx="1.25" fill="#F0C444"/>
-  <rect x="24" y="22" width="184" height="27" rx="13.5" fill="#0E1B2B" stroke="#263E5C"/>
-  <circle cx="40" cy="35.5" r="4" fill="#F0C444"/>
-  <text x="53" y="40" font-family="Menlo,Consolas,monospace" font-size="11" fill="#CBD5E1">CHITTAGONG, BD</text>
-  <text x="24" y="114" font-family="Arial,Helvetica,sans-serif" font-size="49" font-weight="700" letter-spacing="-1.4" fill="#F8FAFC">mac<tspan fill="#F0C444">.</tspan>alvi</text>
-  <text x="24" y="146" font-family="Arial,Helvetica,sans-serif" font-size="15.2" fill="#CBD5E1">Pixels, products &amp; the beautiful game.</text>
-  <text x="24" y="174" font-family="Menlo,Consolas,monospace" font-size="10.5" fill="#94A3B8">RETAIL  ·  RMG  ·  SOFTWARE ENGINEERING</text>
-  <rect x="24" y="196" width="342" height="74" rx="10" fill="#0E1B2B" fill-opacity=".85" stroke="#263E5C"/>
-  <path d="M195 196V270 M24 233H366" stroke="#263E5C" stroke-width="1"/>
-  <circle cx="195" cy="233" r="25" fill="none" stroke="#263E5C"/>
-  <path d="M24 215H51V251H24 M366 215H339V251H366" stroke="#263E5C" fill="none"/>
-  <path d="M109 224L195 233L272 215M195 233L256 248" fill="none" stroke="#034694" stroke-width="2"/>
-  <circle cx="109" cy="224" r="5" fill="#38BDF8"/><circle cx="195" cy="233" r="6" fill="#F0C444"/><circle cx="272" cy="215" r="5" fill="#F0C444"/><circle cx="256" cy="248" r="4" fill="#38BDF8"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 460" width="390" height="460" role="img" aria-labelledby="mobile-title mobile-desc">
+<title id="mobile-title">mac.alvi — Pixels, products &amp; the beautiful game.</title>
+<desc id="mobile-desc">Mobile adaptation of the original raised-lettering hero: a running stickman below the tagline and an elevated football tactics field.</desc>
+<defs>
+  <pattern id="mobile-grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#203049" stroke-width=".75"/></pattern>
+  <linearGradient id="mobile-field" x1="0" y1="0" x2=".9" y2="1"><stop stop-color="#233C5A"/><stop offset=".45" stop-color="#132740"/><stop offset="1" stop-color="#0D1A2B"/></linearGradient>
+  <filter id="mobile-shadow" x="-25%" y="-30%" width="160%" height="175%"><feGaussianBlur stdDeviation="5"/></filter>
+</defs>
+<style>
+ .m-travel { animation:mobile-run 5.6s cubic-bezier(.2,.7,.2,1) 1 both; }
+ .m-arm-a,.m-leg-b { animation:mobile-pump-a .56s ease-in-out 10 alternate; transform-origin:0px 0px; }
+ .m-arm-b,.m-leg-a { animation:mobile-pump-b .56s ease-in-out 10 alternate; transform-origin:0px 0px; }
+ .m-ball { animation:mobile-kick 5.6s ease-out 1 both; }
+ @keyframes mobile-run { 0%,12% { transform:translate(-94px,0); } 80%,100% { transform:translate(98px,0); } }
+ @keyframes mobile-pump-a { from { transform:rotate(-9deg); } to { transform:rotate(9deg); } }
+ @keyframes mobile-pump-b { from { transform:rotate(8deg); } to { transform:rotate(-8deg); } }
+ @keyframes mobile-kick { 0%,12% { transform:translate(0,0); } 80%,100% { transform:translate(69px,-58px); } }
+ @media(prefers-reduced-motion:reduce) { .m-travel,.m-arm-a,.m-arm-b,.m-leg-a,.m-leg-b,.m-ball {animation:none!important;} }
+</style>
+<rect width="390" height="460" rx="16" fill="#0A1019"/>
+<rect width="390" height="460" rx="16" fill="url(#mobile-grid)" opacity=".36"/>
+<rect x="1" y="1" width="388" height="458" rx="15" fill="none" stroke="#2A3B52" stroke-width="2"/>
+<rect x="0" y="0" width="8" height="460" fill="#1658B5"/>
+<circle cx="28" cy="30" r="4.5" fill="#F0C444"/>
+<text x="41" y="35" fill="#BFCBDA" font-family="Arial,Helvetica,sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.5">FATALMONK / PORTFOLIO</text>
+<path d="M21 53H369" stroke="#2C3B51"/>
+<!-- Original raised lettering treatment adapted to one phone-width line. -->
+<text x="26" y="124" fill="#08152A" font-family="Arial,Helvetica,sans-serif" font-size="59" font-weight="800" letter-spacing="-2.5">mac.alvi</text>
+<text x="24" y="122" fill="#23518A" font-family="Arial,Helvetica,sans-serif" font-size="59" font-weight="800" letter-spacing="-2.5">mac.alvi</text>
+<text x="22" y="120" fill="#397BC9" font-family="Arial,Helvetica,sans-serif" font-size="59" font-weight="800" letter-spacing="-2.5">mac.alvi</text>
+<text x="21" y="118" fill="#F7FAFE" font-family="Arial,Helvetica,sans-serif" font-size="59" font-weight="800" letter-spacing="-2.5">mac.alvi</text>
+<path d="M24 136H137" stroke="#347DDB" stroke-width="4" stroke-linecap="round"/>
+<text x="25" y="169" fill="#FFFFFF" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="700">Pixels, products &amp;</text>
+<text x="25" y="195" fill="#F0C444" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="700">the beautiful game.</text>
+<!-- Small running figure lives beneath the tagline, above the tactics field. -->
+<path d="M27 274H360" stroke="#244365" stroke-width="1.4"/>
+<path d="M27 274H108" stroke="#397BC9" stroke-width="2"/>
+<g transform="translate(180 248)" aria-hidden="true">
+  <g class="m-travel">
+    <ellipse cx="0" cy="23" rx="19" ry="3" fill="#000611" opacity=".55"/>
+    <circle cy="-20" r="8" fill="#10243B" stroke="#F7FAFE" stroke-width="2.8"/>
+    <path d="M-1 -10L2 6" fill="none" stroke="#F7FAFE" stroke-width="3.2" stroke-linecap="round"/>
+    <g class="m-arm-a"><path d="M0 -5L-12 0L-17 -5" fill="none" stroke="#F0C444" stroke-width="3" stroke-linecap="round"/></g>
+    <g class="m-arm-b"><path d="M0 -5L11 -12L18 -10" fill="none" stroke="#7FB9FF" stroke-width="3" stroke-linecap="round"/></g>
+    <g class="m-leg-a"><path d="M2 6L-8 15L-18 16" fill="none" stroke="#F7FAFE" stroke-width="3.2" stroke-linecap="round"/></g>
+    <g class="m-leg-b"><path d="M2 6L13 13L20 20" fill="none" stroke="#7FB9FF" stroke-width="3.2" stroke-linecap="round"/></g>
+  </g>
+</g>
+<!-- Compact raised tactics plate reprises the original three-dimensional board. -->
+<rect x="37" y="304" width="323" height="137" rx="12" fill="#000510" opacity=".7" filter="url(#mobile-shadow)"/>
+<path d="M29 419H354L363 430H38Z" fill="#152E4B"/>
+<path d="M354 298L363 308V430L354 419Z" fill="#0E2036"/>
+<rect x="26" y="294" width="328" height="126" rx="11" fill="url(#mobile-field)" stroke="#3E7BB9" stroke-width="1.6"/>
+<path d="M37 306H344 M37 306V407" stroke="#6BA5E3" stroke-opacity=".55" fill="none"/>
+<path d="M190 294V420" stroke="#2D4F71"/>
+<circle cx="190" cy="357" r="29" fill="none" stroke="#2D4F71"/>
+<path d="M26 324H56V390H26 M354 324H324V390H354" fill="none" stroke="#2D4F71" stroke-width="1.3"/>
+<path d="M83 395Q111 333 221 350" stroke="#4595F0" stroke-width="2.5" stroke-linecap="round" fill="none" stroke-dasharray="6 5"/>
+<circle cx="221" cy="350" r="23" fill="none" stroke="#F0C444" stroke-opacity=".75"/>
+<circle cx="221" cy="350" r="34" fill="none" stroke="#F0C444" stroke-opacity=".3"/>
+<g transform="translate(82 395)" class="m-ball"><circle r="10" fill="#F9FBFD" stroke="#F0C444" stroke-width="1.5"/><path d="M0 -5L5 -1L3 4H-3L-5 -1Z" fill="#1557B1"/></g>
+<text x="40" y="313" fill="#9CBBD8" font-family="Arial,Helvetica,sans-serif" font-size="10" letter-spacing="1.3">BUILD / PLAY</text>
+<text x="350" y="447" text-anchor="end" fill="#6D8CAC" font-family="Arial,Helvetica,sans-serif" font-size="9" letter-spacing="1.1">CHITTAGONG · BD</text>
 </svg>

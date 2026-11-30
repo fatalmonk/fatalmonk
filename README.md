@@ -2,7 +2,7 @@
   <picture>
     <source media="(max-width: 620px)" srcset="./assets/profile-hero-mobile.svg" />
     <source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile-hero-static.svg" />
-    <img src="./assets/profile-hero-animated.svg" width="960" alt="mac.alvi — Pixels, products and the beautiful game." />
+    <img src="./assets/profile-hero-animated.svg" width="960" alt="mac.alvi in raised lettering, an animated running stickman below the tagline, and a raised football tactics field." />
   </picture>
 </p>
 
