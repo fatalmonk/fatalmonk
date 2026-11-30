@@ -1,12 +1,9 @@
 <p align="center">
   <picture>
+    <source media="(max-width: 620px)" srcset="./assets/profile-hero-mobile.svg" />
     <source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile-hero-static.svg" />
-    <img src="./assets/profile-hero-animated.svg" width="960" alt="mac.alvi — Pixels, products &amp; the beautiful game." />
+    <img src="./assets/profile-hero-animated.svg" width="960" alt="mac.alvi — Pixels, products and the beautiful game." />
   </picture>
-</p>
-
-<p align="center">
-  <img src="./assets/pillars-strip.svg" width="960" alt="Three interests: football culture, software systems, and garment production." />
 </p>
 
 ### Where operations meet product design.
@@ -15,11 +12,7 @@ I'm a **business operator and product builder** based in Chittagong, Bangladesh.
 
 **What matters to me:** clear interfaces, dependable systems, measurable improvements, and a little football along the way.
 
-<p align="center">
-  <img src="./terminal.svg" width="960" alt="Elevated terminal illustrating work at Lucky Store, KTL, StitchOS, and software engineering." />
-</p>
-
-[Current work](#01--current-work) · [Design projects](#02--design--side-projects) · [Tools](#03--tools--practice) · [Get in touch](#04--elsewhere)
+[Current work](#01--current-work) · [Design projects](#02--design--side-projects) · [Tools](#03--tools--practice) · [Elsewhere](#04--elsewhere)
 
 ---
 
@@ -42,6 +35,13 @@ A ready-made garment manufacturer. My work includes its company website and expl
 An in-development garment manufacturing execution system exploring RFID-assisted tracking, work-in-progress visibility, and traceable factory events.
 
 **Status:** In development · Private codebase
+
+<p align="center">
+  <picture>
+    <source media="(max-width: 620px)" srcset="./assets/terminal-mobile.svg" />
+    <img src="./assets/terminal.svg" width="960" alt="Current work across Lucky Store, KTL, StitchOS in development, and software engineering." />
+  </picture>
+</p>
 
 ---
 
@@ -67,12 +67,22 @@ An Islamic puzzle project with an enquiry-only shop experience taking shape.
 
 <sub>Selected work includes active builds and experiments. Not every feature or deployment is production-ready.</sub>
 
+<p align="center">
+  <picture>
+    <source media="(max-width: 620px)" srcset="./assets/pillars-strip-mobile.svg" />
+    <img src="./assets/pillars-strip.svg" width="960" alt="Three interests: football culture, software systems, and garment production." />
+  </picture>
+</p>
+
 ---
 
 ## 03 / Tools & practice
 
 <p align="center">
-  <img src="./assets/technology-stack.svg" width="960" alt="Three elevated technology stacks: interfaces, services, and data and edge." />
+  <picture>
+    <source media="(max-width: 620px)" srcset="./assets/technology-stack-mobile.svg" />
+    <img src="./assets/technology-stack.svg" width="960" alt="Three technology stacks: interfaces, services, and data and edge." />
+  </picture>
 </p>
 
 **Languages & interfaces**

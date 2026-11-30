@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 468" width="390" height="468" role="img" aria-label="Football culture, software systems, and garment production"><defs>
+    <style>
+      .sans { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    </style>
+  </defs>
+<g transform="translate(8 4) scale(1.225)">
+    <rect x="0.5" y="0.5" width="305" height="117" rx="12" fill="#16283F" stroke="#263E5C"/>
+    <rect x="20" y="20" width="32" height="32" rx="8" fill="#034694" fill-opacity="0.35" stroke="#034694"/>
+    <!-- Pitch Icon -->
+    <rect x="28" y="30" width="16" height="12" rx="1.5" fill="none" stroke="#F0C444" stroke-width="1.4"/>
+    <line x1="36" y1="30" x2="36" y2="42" stroke="#F0C444" stroke-width="1.2"/>
+    <circle cx="36" cy="36" r="2.2" fill="none" stroke="#F0C444" stroke-width="1.2"/>
+
+    <text x="64" y="33" class="mono" font-size="10.5" fill="#F0C444" letter-spacing="0.9">01 / FOOTBALL CULTURE</text>
+    <text x="64" y="51" class="sans" font-size="15" font-weight="600" fill="#F8FAFC">The Beautiful Game</text>
+    <text x="20" y="82" class="sans" font-size="12.5" fill="#94A3B8">Tactics, matchday rituals, and building</text>
+    <text x="20" y="99" class="sans" font-size="12.5" fill="#94A3B8">archives for the leagues we love.</text>
+  </g>
+<g transform="translate(8 162) scale(1.225)">
+    <rect x="0.5" y="0.5" width="305" height="117" rx="12" fill="#16283F" stroke="#263E5C"/>
+    <rect x="20" y="20" width="32" height="32" rx="8" fill="#0E1B2B" stroke="#263E5C"/>
+    <!-- Code / Terminal Icon -->
+    <polyline points="31,32 27,36 31,40" fill="none" stroke="#F0C444" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="41,32 45,36 41,40" fill="none" stroke="#F0C444" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="38" y1="31" x2="34" y2="41" stroke="#38BDF8" stroke-width="1.4" stroke-linecap="round"/>
+
+    <text x="64" y="33" class="mono" font-size="10.5" fill="#F0C444" letter-spacing="0.9">02 / SOFTWARE SYSTEMS</text>
+    <text x="64" y="51" class="sans" font-size="15" font-weight="600" fill="#F8FAFC">Operational Product</text>
+    <text x="20" y="82" class="sans" font-size="12.5" fill="#94A3B8">Full-stack commerce, resilient POS,</text>
+    <text x="20" y="99" class="sans" font-size="12.5" fill="#94A3B8">and edge-first web infrastructure.</text>
+  </g>
+<g transform="translate(8 320) scale(1.225)">
+    <rect x="0.5" y="0.5" width="305" height="117" rx="12" fill="#16283F" stroke="#263E5C"/>
+    <rect x="20" y="20" width="32" height="32" rx="8" fill="#0E1B2B" stroke="#263E5C"/>
+    <!-- Weave / Telemetry Icon -->
+    <path d="M28 33 H44 M28 39 H44 M33 29 V43 M39 29 V43" stroke="#F0C444" stroke-width="1.4" stroke-linecap="round"/>
+
+    <text x="64" y="33" class="mono" font-size="10.5" fill="#F0C444" letter-spacing="0.9">03 / GARMENT PRODUCTION</text>
+    <text x="64" y="51" class="sans" font-size="15" font-weight="600" fill="#F8FAFC">Factory Traceability</text>
+    <text x="20" y="82" class="sans" font-size="12.5" fill="#94A3B8">Woven manufacturing workflows,</text>
+    <text x="20" y="99" class="sans" font-size="12.5" fill="#94A3B8">RFID tracking, and production KPIs.</text>
+  </g>
+</svg>

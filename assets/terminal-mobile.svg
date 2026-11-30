@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 344" width="390" height="344" role="img" aria-label="Four current work areas: Lucky Store, KTL, StitchOS in development, and software engineering.">
+<rect x=".5" y=".5" width="389" height="343" rx="14" fill="#0E1B2B" stroke="#263E5C"/>
+<path d="M14 1H376Q389 1 389 14V39H1V14Q1 1 14 1" fill="#16283F"/><path d="M1 39H389" stroke="#263E5C"/>
+<circle cx="19" cy="20" r="5" fill="#F0C444"/><circle cx="36" cy="20" r="5" fill="#034694"/><circle cx="53" cy="20" r="5" fill="#334E68"/>
+<text x="195" y="24" text-anchor="middle" font-family="Menlo,Consolas,monospace" font-size="11" fill="#94A3B8">fatalmonk — current work</text>
+<text x="20" y="68" font-family="Menlo,Consolas,monospace" font-size="12.5" fill="#F0C444">❯ <tspan fill="#F8FAFC">./status --overview</tspan></text>
+<path d="M20 77H370" stroke="#263E5C"/>
+<text x="20" y="99" font-family="Menlo,Consolas,monospace" font-size="11" fill="#64748B">01</text><text x="53" y="99" font-family="Menlo,Consolas,monospace" font-size="13.5" fill="#38BDF8">lucky-store</text><text x="53" y="117" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#CBD5E1">Storefront, POS, inventory workflows</text>
+<path d="M20 132H370" stroke="#263E5C"/>
+<text x="20" y="153" font-family="Menlo,Consolas,monospace" font-size="11" fill="#64748B">02</text><text x="53" y="153" font-family="Menlo,Consolas,monospace" font-size="13.5" fill="#38BDF8">ktl-textile</text><text x="53" y="171" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#CBD5E1">RMG operations and production analysis</text>
+<path d="M20 187H370" stroke="#263E5C"/>
+<text x="20" y="208" font-family="Menlo,Consolas,monospace" font-size="11" fill="#64748B">03</text><text x="53" y="208" font-family="Menlo,Consolas,monospace" font-size="13.5" fill="#F0C444">stitch-os</text><text x="53" y="226" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#CBD5E1">In development · RFID and traceability</text>
+<path d="M20 242H370" stroke="#263E5C"/>
+<text x="20" y="263" font-family="Menlo,Consolas,monospace" font-size="11" fill="#64748B">04</text><text x="53" y="263" font-family="Menlo,Consolas,monospace" font-size="13.5" fill="#38BDF8">engineering</text><text x="53" y="281" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#CBD5E1">TypeScript · React · Next.js · Python</text>
+<path d="M20 296H370" stroke="#263E5C"/>
+<text x="20" y="323" font-family="Menlo,Consolas,monospace" font-size="12" fill="#F0C444">❯ <tspan fill="#94A3B8">ready for next build</tspan></text><rect x="219" y="311" width="7" height="14" rx="1" fill="#F0C444"/>
+</svg>

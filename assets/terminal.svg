@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 264" width="960" height="264" role="img" aria-label="Elevated terminal illustrating work at Lucky Store, KTL, StitchOS, and software engineering.">
+  <defs>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      .cursor { animation: blink 1.1s infinite; }
+      @media (prefers-reduced-motion: reduce) {
+        .cursor { animation: none; }
+      }
+    </style>
+  </defs>
+
+  <!-- Outer Elevated Frame -->
+  <rect x="0.5" y="0.5" width="959" height="263" rx="14" fill="#0E1B2B" stroke="#263E5C"/>
+
+  <!-- Title Bar -->
+  <path d="M 1 14 Q 1 1 14 1 L 946 1 Q 959 1 959 14 L 959 38 L 1 38 Z" fill="#16283F"/>
+  <line x1="1" y1="38" x2="959" y2="38" stroke="#263E5C" stroke-width="1"/>
+
+  <!-- Brand-Toned Window Controls -->
+  <circle cx="22" cy="19.5" r="5.5" fill="#F0C444"/>
+  <circle cx="40" cy="19.5" r="5.5" fill="#034694"/>
+  <circle cx="58" cy="19.5" r="5.5" fill="#334E68"/>
+  <text x="480" y="23.5" text-anchor="middle" class="mono" font-size="11.5" fill="#94A3B8">fatalmonk — zsh — operations.sh</text>
+
+  <!-- Command Prompt -->
+  <text x="28" y="68" class="mono" font-size="13">
+    <tspan fill="#F0C444">❯</tspan>
+    <tspan fill="#F8FAFC" font-weight="600"> ./status --overview</tspan>
+  </text>
+
+  <!-- Structured Output Rows -->
+  <text x="28" y="100" class="mono" font-size="12.5">
+    <tspan fill="#64748B">01</tspan>
+    <tspan fill="#38BDF8" dx="12">lucky-store</tspan>
+    <tspan fill="#94A3B8" dx="22">Next.js storefront, retail POS, inventory &amp; catalogue workflows</tspan>
+  </text>
+
+  <text x="28" y="128" class="mono" font-size="12.5">
+    <tspan fill="#64748B">02</tspan>
+    <tspan fill="#38BDF8" dx="12">ktl-textile</tspan>
+    <tspan fill="#94A3B8" dx="22">Executive operations, digital presence &amp; garment production KPIs</tspan>
+  </text>
+
+  <text x="28" y="156" class="mono" font-size="12.5">
+    <tspan fill="#64748B">03</tspan>
+    <tspan fill="#F0C444" dx="12">stitch-os  </tspan>
+    <tspan fill="#94A3B8" dx="22">In-development MES: RFID WIP visibility &amp; traceable factory events</tspan>
+  </text>
+
+  <text x="28" y="184" class="mono" font-size="12.5">
+    <tspan fill="#64748B">04</tspan>
+    <tspan fill="#38BDF8" dx="12">engineering</tspan>
+    <tspan fill="#94A3B8" dx="22">TypeScript · React · Next.js · Python · PostgreSQL · Cloudflare</tspan>
+  </text>
+
+  <!-- Active Next Line -->
+  <text x="28" y="226" class="mono" font-size="13">
+    <tspan fill="#F0C444">❯</tspan>
+    <tspan fill="#64748B" dx="8">ready for next build</tspan>
+  </text>
+  <rect x="206" y="214" width="8" height="15" rx="1.5" fill="#F0C444" class="cursor"/>
+</svg>
