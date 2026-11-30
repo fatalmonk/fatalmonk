@@ -1,21 +1,57 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 460" width="390" height="460" role="img" aria-labelledby="mobile-title mobile-desc">
 <title id="mobile-title">mac.alvi — Pixels, products &amp; the beautiful game.</title>
-<desc id="mobile-desc">Mobile adaptation of the original raised-lettering hero: a running stickman below the tagline and an elevated football tactics field.</desc>
+<desc id="mobile-desc">Mobile adaptation of the original raised-lettering hero: an articulated six-second runner below the tagline and an elevated football tactics field.</desc>
 <defs>
   <pattern id="mobile-grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#203049" stroke-width=".75"/></pattern>
   <linearGradient id="mobile-field" x1="0" y1="0" x2=".9" y2="1"><stop stop-color="#233C5A"/><stop offset=".45" stop-color="#132740"/><stop offset="1" stop-color="#0D1A2B"/></linearGradient>
   <filter id="mobile-shadow" x="-25%" y="-30%" width="160%" height="175%"><feGaussianBlur stdDeviation="5"/></filter>
 </defs>
 <style>
- .m-travel { animation:mobile-run 5.6s cubic-bezier(.2,.7,.2,1) 1 both; }
- .m-arm-a,.m-leg-b { animation:mobile-pump-a .56s ease-in-out 10 alternate; transform-origin:0px 0px; }
- .m-arm-b,.m-leg-a { animation:mobile-pump-b .56s ease-in-out 10 alternate; transform-origin:0px 0px; }
- .m-ball { animation:mobile-kick 5.6s ease-out 1 both; }
- @keyframes mobile-run { 0%,12% { transform:translate(-94px,0); } 80%,100% { transform:translate(98px,0); } }
- @keyframes mobile-pump-a { from { transform:rotate(-9deg); } to { transform:rotate(9deg); } }
- @keyframes mobile-pump-b { from { transform:rotate(8deg); } to { transform:rotate(-8deg); } }
- @keyframes mobile-kick { 0%,12% { transform:translate(0,0); } 80%,100% { transform:translate(69px,-58px); } }
- @media(prefers-reduced-motion:reduce) { .m-travel,.m-arm-a,.m-arm-b,.m-leg-a,.m-leg-b,.m-ball {animation:none!important;} }
+  .runner-arm-l{transform-origin:0px 0px;animation:runner-arm-l-frames 6s linear 1 both}
+  @keyframes runner-arm-l-frames{0%{transform:rotate(-35deg)} 10%{transform:rotate(-35deg)} 20%{transform:rotate(-58deg)} 21.7188%{transform:rotate(-35deg)} 23.4375%{transform:rotate(55deg)} 25.1562%{transform:rotate(34deg)} 26.875%{transform:rotate(-58deg)} 28.5938%{transform:rotate(-35deg)} 30.3125%{transform:rotate(55deg)} 32.0312%{transform:rotate(34deg)} 33.75%{transform:rotate(-58deg)} 35.4688%{transform:rotate(-35deg)} 37.1875%{transform:rotate(55deg)} 38.9062%{transform:rotate(34deg)} 40.625%{transform:rotate(-58deg)} 42.3438%{transform:rotate(-35deg)} 44.0625%{transform:rotate(55deg)} 45.7812%{transform:rotate(34deg)} 47.5%{transform:rotate(-58deg)} 49.2188%{transform:rotate(-35deg)} 50.9375%{transform:rotate(55deg)} 52.6562%{transform:rotate(34deg)} 54.375%{transform:rotate(-58deg)} 56.0938%{transform:rotate(-35deg)} 57.8125%{transform:rotate(55deg)} 59.5312%{transform:rotate(34deg)} 61.25%{transform:rotate(-58deg)} 62.9688%{transform:rotate(-35deg)} 64.6875%{transform:rotate(55deg)} 66.4062%{transform:rotate(34deg)} 68.125%{transform:rotate(-58deg)} 69.8438%{transform:rotate(-35deg)} 71.5625%{transform:rotate(55deg)} 73.2812%{transform:rotate(34deg)} 75%{transform:rotate(-58deg)} 82%{transform:rotate(-17.5deg)} 90%{transform:rotate(-5.0deg)} 100%{transform:rotate(-5.0deg)}}
+  .runner-arm-r{transform-origin:0px 0px;animation:runner-arm-r-frames 6s linear 1 both}
+  @keyframes runner-arm-r-frames{0%{transform:rotate(32deg)} 10%{transform:rotate(32deg)} 20%{transform:rotate(52deg)} 21.7188%{transform:rotate(35deg)} 23.4375%{transform:rotate(-54deg)} 25.1562%{transform:rotate(-31deg)} 26.875%{transform:rotate(52deg)} 28.5938%{transform:rotate(35deg)} 30.3125%{transform:rotate(-54deg)} 32.0312%{transform:rotate(-31deg)} 33.75%{transform:rotate(52deg)} 35.4688%{transform:rotate(35deg)} 37.1875%{transform:rotate(-54deg)} 38.9062%{transform:rotate(-31deg)} 40.625%{transform:rotate(52deg)} 42.3438%{transform:rotate(35deg)} 44.0625%{transform:rotate(-54deg)} 45.7812%{transform:rotate(-31deg)} 47.5%{transform:rotate(52deg)} 49.2188%{transform:rotate(35deg)} 50.9375%{transform:rotate(-54deg)} 52.6562%{transform:rotate(-31deg)} 54.375%{transform:rotate(52deg)} 56.0938%{transform:rotate(35deg)} 57.8125%{transform:rotate(-54deg)} 59.5312%{transform:rotate(-31deg)} 61.25%{transform:rotate(52deg)} 62.9688%{transform:rotate(35deg)} 64.6875%{transform:rotate(-54deg)} 66.4062%{transform:rotate(-31deg)} 68.125%{transform:rotate(52deg)} 69.8438%{transform:rotate(35deg)} 71.5625%{transform:rotate(-54deg)} 73.2812%{transform:rotate(-31deg)} 75%{transform:rotate(52deg)} 82%{transform:rotate(17.5deg)} 90%{transform:rotate(7.3deg)} 100%{transform:rotate(7.3deg)}}
+  .runner-elbow-l{transform-origin:0px 0px;animation:runner-elbow-l-frames 6s linear 1 both}
+  @keyframes runner-elbow-l-frames{0%{transform:rotate(-50deg)} 10%{transform:rotate(-50deg)} 20%{transform:rotate(-55deg)} 21.7188%{transform:rotate(-75deg)} 23.4375%{transform:rotate(-35deg)} 25.1562%{transform:rotate(-60deg)} 26.875%{transform:rotate(-55deg)} 28.5938%{transform:rotate(-75deg)} 30.3125%{transform:rotate(-35deg)} 32.0312%{transform:rotate(-60deg)} 33.75%{transform:rotate(-55deg)} 35.4688%{transform:rotate(-75deg)} 37.1875%{transform:rotate(-35deg)} 38.9062%{transform:rotate(-60deg)} 40.625%{transform:rotate(-55deg)} 42.3438%{transform:rotate(-75deg)} 44.0625%{transform:rotate(-35deg)} 45.7812%{transform:rotate(-60deg)} 47.5%{transform:rotate(-55deg)} 49.2188%{transform:rotate(-75deg)} 50.9375%{transform:rotate(-35deg)} 52.6562%{transform:rotate(-60deg)} 54.375%{transform:rotate(-55deg)} 56.0938%{transform:rotate(-75deg)} 57.8125%{transform:rotate(-35deg)} 59.5312%{transform:rotate(-60deg)} 61.25%{transform:rotate(-55deg)} 62.9688%{transform:rotate(-75deg)} 64.6875%{transform:rotate(-35deg)} 66.4062%{transform:rotate(-60deg)} 68.125%{transform:rotate(-55deg)} 69.8438%{transform:rotate(-75deg)} 71.5625%{transform:rotate(-35deg)} 73.2812%{transform:rotate(-60deg)} 75%{transform:rotate(-55deg)} 82%{transform:rotate(-37.5deg)} 90%{transform:rotate(-8.4deg)} 100%{transform:rotate(-8.4deg)}}
+  .runner-elbow-r{transform-origin:0px 0px;animation:runner-elbow-r-frames 6s linear 1 both}
+  @keyframes runner-elbow-r-frames{0%{transform:rotate(39deg)} 10%{transform:rotate(39deg)} 20%{transform:rotate(60deg)} 21.7188%{transform:rotate(75deg)} 23.4375%{transform:rotate(38deg)} 25.1562%{transform:rotate(62deg)} 26.875%{transform:rotate(60deg)} 28.5938%{transform:rotate(75deg)} 30.3125%{transform:rotate(38deg)} 32.0312%{transform:rotate(62deg)} 33.75%{transform:rotate(60deg)} 35.4688%{transform:rotate(75deg)} 37.1875%{transform:rotate(38deg)} 38.9062%{transform:rotate(62deg)} 40.625%{transform:rotate(60deg)} 42.3438%{transform:rotate(75deg)} 44.0625%{transform:rotate(38deg)} 45.7812%{transform:rotate(62deg)} 47.5%{transform:rotate(60deg)} 49.2188%{transform:rotate(75deg)} 50.9375%{transform:rotate(38deg)} 52.6562%{transform:rotate(62deg)} 54.375%{transform:rotate(60deg)} 56.0938%{transform:rotate(75deg)} 57.8125%{transform:rotate(38deg)} 59.5312%{transform:rotate(62deg)} 61.25%{transform:rotate(60deg)} 62.9688%{transform:rotate(75deg)} 64.6875%{transform:rotate(38deg)} 66.4062%{transform:rotate(62deg)} 68.125%{transform:rotate(60deg)} 69.8438%{transform:rotate(75deg)} 71.5625%{transform:rotate(38deg)} 73.2812%{transform:rotate(62deg)} 75%{transform:rotate(60deg)} 82%{transform:rotate(37.5deg)} 90%{transform:rotate(8.4deg)} 100%{transform:rotate(8.4deg)}}
+  .runner-thigh-l{transform-origin:0px 0px;animation:runner-thigh-l-frames 6s linear 1 both}
+  @keyframes runner-thigh-l-frames{0%{transform:rotate(-28deg)} 10%{transform:rotate(-28deg)} 20%{transform:rotate(-50deg)} 21.7188%{transform:rotate(-37deg)} 23.4375%{transform:rotate(39deg)} 25.1562%{transform:rotate(31deg)} 26.875%{transform:rotate(-50deg)} 28.5938%{transform:rotate(-37deg)} 30.3125%{transform:rotate(39deg)} 32.0312%{transform:rotate(31deg)} 33.75%{transform:rotate(-50deg)} 35.4688%{transform:rotate(-37deg)} 37.1875%{transform:rotate(39deg)} 38.9062%{transform:rotate(31deg)} 40.625%{transform:rotate(-50deg)} 42.3438%{transform:rotate(-37deg)} 44.0625%{transform:rotate(39deg)} 45.7812%{transform:rotate(31deg)} 47.5%{transform:rotate(-50deg)} 49.2188%{transform:rotate(-37deg)} 50.9375%{transform:rotate(39deg)} 52.6562%{transform:rotate(31deg)} 54.375%{transform:rotate(-50deg)} 56.0938%{transform:rotate(-37deg)} 57.8125%{transform:rotate(39deg)} 59.5312%{transform:rotate(31deg)} 61.25%{transform:rotate(-50deg)} 62.9688%{transform:rotate(-37deg)} 64.6875%{transform:rotate(39deg)} 66.4062%{transform:rotate(31deg)} 68.125%{transform:rotate(-50deg)} 69.8438%{transform:rotate(-37deg)} 71.5625%{transform:rotate(39deg)} 73.2812%{transform:rotate(31deg)} 75%{transform:rotate(-50deg)} 82%{transform:rotate(-18.5deg)} 90%{transform:rotate(-4.5deg)} 100%{transform:rotate(-4.5deg)}}
+  .runner-thigh-r{transform-origin:0px 0px;animation:runner-thigh-r-frames 6s linear 1 both}
+  @keyframes runner-thigh-r-frames{0%{transform:rotate(32deg)} 10%{transform:rotate(32deg)} 20%{transform:rotate(39deg)} 21.7188%{transform:rotate(31deg)} 23.4375%{transform:rotate(-50deg)} 25.1562%{transform:rotate(-37deg)} 26.875%{transform:rotate(39deg)} 28.5938%{transform:rotate(31deg)} 30.3125%{transform:rotate(-50deg)} 32.0312%{transform:rotate(-37deg)} 33.75%{transform:rotate(39deg)} 35.4688%{transform:rotate(31deg)} 37.1875%{transform:rotate(-50deg)} 38.9062%{transform:rotate(-37deg)} 40.625%{transform:rotate(39deg)} 42.3438%{transform:rotate(31deg)} 44.0625%{transform:rotate(-50deg)} 45.7812%{transform:rotate(-37deg)} 47.5%{transform:rotate(39deg)} 49.2188%{transform:rotate(31deg)} 50.9375%{transform:rotate(-50deg)} 52.6562%{transform:rotate(-37deg)} 54.375%{transform:rotate(39deg)} 56.0938%{transform:rotate(31deg)} 57.8125%{transform:rotate(-50deg)} 59.5312%{transform:rotate(-37deg)} 61.25%{transform:rotate(39deg)} 62.9688%{transform:rotate(31deg)} 64.6875%{transform:rotate(-50deg)} 66.4062%{transform:rotate(-37deg)} 68.125%{transform:rotate(39deg)} 69.8438%{transform:rotate(31deg)} 71.5625%{transform:rotate(-50deg)} 73.2812%{transform:rotate(-37deg)} 75%{transform:rotate(39deg)} 82%{transform:rotate(15.5deg)} 90%{transform:rotate(5.0deg)} 100%{transform:rotate(5.0deg)}}
+  .runner-shin-l{transform-origin:0px 0px;animation:runner-shin-l-frames 6s linear 1 both}
+  @keyframes runner-shin-l-frames{0%{transform:rotate(62deg)} 10%{transform:rotate(62deg)} 20%{transform:rotate(6deg)} 21.7188%{transform:rotate(58deg)} 23.4375%{transform:rotate(-42deg)} 25.1562%{transform:rotate(-65deg)} 26.875%{transform:rotate(6deg)} 28.5938%{transform:rotate(58deg)} 30.3125%{transform:rotate(-42deg)} 32.0312%{transform:rotate(-65deg)} 33.75%{transform:rotate(6deg)} 35.4688%{transform:rotate(58deg)} 37.1875%{transform:rotate(-42deg)} 38.9062%{transform:rotate(-65deg)} 40.625%{transform:rotate(6deg)} 42.3438%{transform:rotate(58deg)} 44.0625%{transform:rotate(-42deg)} 45.7812%{transform:rotate(-65deg)} 47.5%{transform:rotate(6deg)} 49.2188%{transform:rotate(58deg)} 50.9375%{transform:rotate(-42deg)} 52.6562%{transform:rotate(-65deg)} 54.375%{transform:rotate(6deg)} 56.0938%{transform:rotate(58deg)} 57.8125%{transform:rotate(-42deg)} 59.5312%{transform:rotate(-65deg)} 61.25%{transform:rotate(6deg)} 62.9688%{transform:rotate(58deg)} 64.6875%{transform:rotate(-42deg)} 66.4062%{transform:rotate(-65deg)} 68.125%{transform:rotate(6deg)} 69.8438%{transform:rotate(58deg)} 71.5625%{transform:rotate(-42deg)} 73.2812%{transform:rotate(-65deg)} 75%{transform:rotate(6deg)} 82%{transform:rotate(29.0deg)} 90%{transform:rotate(2.8deg)} 100%{transform:rotate(2.8deg)}}
+  .runner-shin-r{transform-origin:0px 0px;animation:runner-shin-r-frames 6s linear 1 both}
+  @keyframes runner-shin-r-frames{0%{transform:rotate(-55deg)} 10%{transform:rotate(-55deg)} 20%{transform:rotate(-42deg)} 21.7188%{transform:rotate(-65deg)} 23.4375%{transform:rotate(6deg)} 25.1562%{transform:rotate(58deg)} 26.875%{transform:rotate(-42deg)} 28.5938%{transform:rotate(-65deg)} 30.3125%{transform:rotate(6deg)} 32.0312%{transform:rotate(58deg)} 33.75%{transform:rotate(-42deg)} 35.4688%{transform:rotate(-65deg)} 37.1875%{transform:rotate(6deg)} 38.9062%{transform:rotate(58deg)} 40.625%{transform:rotate(-42deg)} 42.3438%{transform:rotate(-65deg)} 44.0625%{transform:rotate(6deg)} 45.7812%{transform:rotate(58deg)} 47.5%{transform:rotate(-42deg)} 49.2188%{transform:rotate(-65deg)} 50.9375%{transform:rotate(6deg)} 52.6562%{transform:rotate(58deg)} 54.375%{transform:rotate(-42deg)} 56.0938%{transform:rotate(-65deg)} 57.8125%{transform:rotate(6deg)} 59.5312%{transform:rotate(58deg)} 61.25%{transform:rotate(-42deg)} 62.9688%{transform:rotate(-65deg)} 64.6875%{transform:rotate(6deg)} 66.4062%{transform:rotate(58deg)} 68.125%{transform:rotate(-42deg)} 69.8438%{transform:rotate(-65deg)} 71.5625%{transform:rotate(6deg)} 73.2812%{transform:rotate(58deg)} 75%{transform:rotate(-42deg)} 82%{transform:rotate(-32.5deg)} 90%{transform:rotate(-7.8deg)} 100%{transform:rotate(-7.8deg)}}
+  .runner-travel{animation:mobile-runner-traverse 6s linear 1 both}
+  @keyframes mobile-runner-traverse{0%,10%{transform:translate(-130px,0)}20%{transform:translate(-85px,0)}75%{transform:translate(155px,0)}90%,100%{transform:translate(173px,0)}}
+  .runner-bob{animation:runner-bob-frames 6s linear 1 both}
+  .runner-lean{transform-origin:2px 6px;animation:runner-lean-frames 6s linear 1 both}
+  @keyframes runner-lean-frames{0%,10%{transform:rotate(-9deg)}20%{transform:rotate(17deg)}75%{transform:rotate(13deg)}90%{transform:rotate(3deg)}100%{transform:rotate(0deg)}}
+  .runner-speed{animation:runner-speed-frames 6s linear 1 both}
+  @keyframes runner-speed-frames{0%,10%{opacity:0}14%{opacity:.85}27%,75%{opacity:.58}90%,100%{opacity:0}}
+  .runner-shadow{transform-origin:0px 27px;animation:runner-shadow-frames 6s linear 1 both}
+  @keyframes runner-shadow-frames{0%,10%{transform:scale(1.12,1)}20%{transform:scale(.8,1)}75%{transform:scale(.95,1)}100%{transform:scale(1,1)}}
+  @keyframes runner-bob-frames{0%{transform:translateY(0px)} 10%{transform:translateY(3px)} 20%{transform:translateY(-3px)} 21.7188%{transform:translateY(1.5px)} 23.4375%{transform:translateY(-2px)} 25.1562%{transform:translateY(0.5px)} 26.875%{transform:translateY(-1px)} 28.5938%{transform:translateY(1.5px)} 30.3125%{transform:translateY(-2px)} 32.0312%{transform:translateY(0.5px)} 33.75%{transform:translateY(-1px)} 35.4688%{transform:translateY(1.5px)} 37.1875%{transform:translateY(-2px)} 38.9062%{transform:translateY(0.5px)} 40.625%{transform:translateY(-1px)} 42.3438%{transform:translateY(1.5px)} 44.0625%{transform:translateY(-2px)} 45.7812%{transform:translateY(0.5px)} 47.5%{transform:translateY(-1px)} 49.2188%{transform:translateY(1.5px)} 50.9375%{transform:translateY(-2px)} 52.6562%{transform:translateY(0.5px)} 54.375%{transform:translateY(-1px)} 56.0938%{transform:translateY(1.5px)} 57.8125%{transform:translateY(-2px)} 59.5312%{transform:translateY(0.5px)} 61.25%{transform:translateY(-1px)} 62.9688%{transform:translateY(1.5px)} 64.6875%{transform:translateY(-2px)} 66.4062%{transform:translateY(0.5px)} 68.125%{transform:translateY(-1px)} 69.8438%{transform:translateY(1.5px)} 71.5625%{transform:translateY(-2px)} 73.2812%{transform:translateY(0.5px)} 75%{transform:translateY(-1px)} 82%{transform:translateY(1px)} 90%{transform:translateY(0px)} 100%{transform:translateY(0px)}}
+  .m-ball{animation:mobile-kick 5.6s ease-out 1 both}
+  @keyframes mobile-kick{0%,12%{transform:translate(0,0)}80%,100%{transform:translate(69px,-58px)}}
+  @media(prefers-reduced-motion:reduce){
+  .m-ball,.runner-travel,.runner-bob,.runner-lean,.runner-speed,.runner-shadow,
+  .runner-arm-l,.runner-arm-r,.runner-elbow-l,.runner-elbow-r,
+  .runner-thigh-l,.runner-thigh-r,.runner-shin-l,.runner-shin-r{animation:none!important}
+  .runner-travel{transform:translate(15px,0)}
+  .runner-bob{transform:translateY(-1px)}
+  .runner-lean{transform:rotate(11deg)}
+  .runner-arm-l{transform:rotate(-48deg)}
+  .runner-arm-r{transform:rotate(47deg)}
+  .runner-elbow-l{transform:rotate(-55deg)}
+  .runner-elbow-r{transform:rotate(60deg)}
+  .runner-thigh-l{transform:rotate(-43deg)}
+  .runner-thigh-r{transform:rotate(33deg)}
+  .runner-shin-l{transform:rotate(7deg)}
+  .runner-shin-r{transform:rotate(-38deg)}
+  .runner-speed{opacity:0}
+  }
 </style>
 <rect width="390" height="460" rx="16" fill="#0A1019"/>
 <rect width="390" height="460" rx="16" fill="url(#mobile-grid)" opacity=".36"/>
@@ -32,20 +68,35 @@
 <path d="M24 136H137" stroke="#347DDB" stroke-width="4" stroke-linecap="round"/>
 <text x="25" y="169" fill="#FFFFFF" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="700">Pixels, products &amp;</text>
 <text x="25" y="195" fill="#F0C444" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="700">the beautiful game.</text>
-<!-- Small running figure lives beneath the tagline, above the tactics field. -->
+<!-- Articulated mobile runner at native-viewBox scale -->
 <path d="M27 274H360" stroke="#244365" stroke-width="1.4"/>
 <path d="M27 274H108" stroke="#397BC9" stroke-width="2"/>
-<g transform="translate(180 248)" aria-hidden="true">
-  <g class="m-travel">
-    <ellipse cx="0" cy="23" rx="19" ry="3" fill="#000611" opacity=".55"/>
-    <circle cy="-20" r="8" fill="#10243B" stroke="#F7FAFE" stroke-width="2.8"/>
-    <path d="M-1 -10L2 6" fill="none" stroke="#F7FAFE" stroke-width="3.2" stroke-linecap="round"/>
-    <g class="m-arm-a"><path d="M0 -5L-12 0L-17 -5" fill="none" stroke="#F0C444" stroke-width="3" stroke-linecap="round"/></g>
-    <g class="m-arm-b"><path d="M0 -5L11 -12L18 -10" fill="none" stroke="#7FB9FF" stroke-width="3" stroke-linecap="round"/></g>
-    <g class="m-leg-a"><path d="M2 6L-8 15L-18 16" fill="none" stroke="#F7FAFE" stroke-width="3.2" stroke-linecap="round"/></g>
-    <g class="m-leg-b"><path d="M2 6L13 13L20 20" fill="none" stroke="#7FB9FF" stroke-width="3.2" stroke-linecap="round"/></g>
-  </g>
-</g>
+<path d="M348 267V282 M356 270V278" stroke="#F0C444" stroke-width="1.4" opacity=".8"/>
+<g transform="translate(180 251) scale(.86)" aria-hidden="true"><g class="runner-travel">
+ <ellipse class="runner-shadow" cy="27" rx="18" ry="2.7" fill="#020914" opacity=".65"/>
+ <g class="runner-speed" stroke="#7FB9FF" stroke-width="1.5" stroke-linecap="round" fill="none"><path d="M-22 -17H-40" opacity=".5" fill="none"/><path d="M-23 -8H-34" opacity=".35" fill="none"/></g>
+ <g class="runner-bob"><g class="runner-lean">
+  <g transform="translate(0 -7)"><g class="runner-arm-r">
+    <path d="M0 0L10 9" stroke="#7FB9FF" stroke-width="3.4" stroke-linecap="round" fill="none"/>
+    <g transform="translate(10 9)"><g class="runner-elbow-r"><path d="M0 0L7 7" stroke="#7FB9FF" stroke-width="3.2" stroke-linecap="round" fill="none"/><circle cx="7" cy="7" r="1.9" fill="#F7FAFE"/></g></g>
+  </g></g>
+  <g transform="translate(2 6)"><g class="runner-thigh-r">
+    <path d="M0 0V12" stroke="#7FB9FF" stroke-width="3.8" stroke-linecap="round" fill="none"/>
+    <g transform="translate(0 12)"><g class="runner-shin-r"><path d="M0 0V10" stroke="#7FB9FF" stroke-width="3.4" stroke-linecap="round" fill="none"/><path d="M0 10H7" stroke="#F8FAFC" stroke-width="2.9" stroke-linecap="round" fill="none"/></g></g>
+  </g></g>
+  <path d="M0 -12Q1 -3 2 6" stroke="#F8FAFC" stroke-width="4.3" stroke-linecap="round" fill="none"/>
+  <circle cy="-23" r="9" fill="#10243B" stroke="#F8FAFC" stroke-width="3"/>
+  <path d="M-1 -27L7 -26" stroke="#F0C444" stroke-width="2" stroke-linecap="round" fill="none"/>
+  <g transform="translate(0 -7)"><g class="runner-arm-l">
+    <path d="M0 0L-9 9" stroke="#F0C444" stroke-width="3.7" stroke-linecap="round" fill="none"/>
+    <g transform="translate(-9 9)"><g class="runner-elbow-l"><path d="M0 0L-7 6" stroke="#F0C444" stroke-width="3.2" stroke-linecap="round" fill="none"/><circle cx="-7" cy="6" r="1.9" fill="#F8FAFC"/></g></g>
+  </g></g>
+  <g transform="translate(2 6)"><g class="runner-thigh-l">
+    <path d="M0 0V12" stroke="#F8FAFC" stroke-width="3.8" stroke-linecap="round" fill="none"/>
+    <g transform="translate(0 12)"><g class="runner-shin-l"><path d="M0 0V10" stroke="#F8FAFC" stroke-width="3.4" stroke-linecap="round" fill="none"/><path d="M0 10H7" stroke="#F0C444" stroke-width="2.9" stroke-linecap="round" fill="none"/></g></g>
+  </g></g>
+ </g></g>
+</g></g>
 <!-- Compact raised tactics plate reprises the original three-dimensional board. -->
 <rect x="37" y="304" width="323" height="137" rx="12" fill="#000510" opacity=".7" filter="url(#mobile-shadow)"/>
 <path d="M29 419H354L363 430H38Z" fill="#152E4B"/>
