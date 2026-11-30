@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 356" role="img" aria-labelledby="title desc">
 <title id="title">mac.alvi — Pixels, products &amp; the beautiful game.</title>
-<desc id="desc">Raised editorial lettering with a layered football tactics panel in Chelsea blue and gold.</desc>
+<desc id="desc">Raised editorial lettering, an articulated six-second stickman runner below the tagline, and a layered football tactics panel in Chelsea blue and gold.</desc>
 <defs>
   <pattern id="grid" width="46" height="46" patternUnits="userSpaceOnUse"><path d="M46 0H0V46" fill="none" stroke="#203049" stroke-width=".8"/></pattern>
   <clipPath id="frame"><rect width="960" height="356" rx="17"/></clipPath>
@@ -25,10 +25,51 @@
   @keyframes spin { 0%,13% { transform: rotate(0deg); } 75%,100% { transform: rotate(720deg); } }
   @keyframes trace { 0%,12% { stroke-dashoffset:265; } 74%,100% { stroke-dashoffset:0; } }
   @keyframes target { 0%,65% { opacity:.3; } 80%,100% { opacity:1; } }
-  @media (prefers-reduced-motion: reduce) {
-    .run,.spin,.route,.target,.elevated-field { animation:none !important; }
-    .route { stroke-dashoffset:0; }
-    .target { opacity:1; }
+
+  .runner-arm-l{transform-origin:0px 0px;animation:runner-arm-l-frames 6s linear 1 both}
+  @keyframes runner-arm-l-frames{0%{transform:rotate(-35deg)} 10%{transform:rotate(-35deg)} 20%{transform:rotate(-58deg)} 21.7188%{transform:rotate(-35deg)} 23.4375%{transform:rotate(55deg)} 25.1562%{transform:rotate(34deg)} 26.875%{transform:rotate(-58deg)} 28.5938%{transform:rotate(-35deg)} 30.3125%{transform:rotate(55deg)} 32.0312%{transform:rotate(34deg)} 33.75%{transform:rotate(-58deg)} 35.4688%{transform:rotate(-35deg)} 37.1875%{transform:rotate(55deg)} 38.9062%{transform:rotate(34deg)} 40.625%{transform:rotate(-58deg)} 42.3438%{transform:rotate(-35deg)} 44.0625%{transform:rotate(55deg)} 45.7812%{transform:rotate(34deg)} 47.5%{transform:rotate(-58deg)} 49.2188%{transform:rotate(-35deg)} 50.9375%{transform:rotate(55deg)} 52.6562%{transform:rotate(34deg)} 54.375%{transform:rotate(-58deg)} 56.0938%{transform:rotate(-35deg)} 57.8125%{transform:rotate(55deg)} 59.5312%{transform:rotate(34deg)} 61.25%{transform:rotate(-58deg)} 62.9688%{transform:rotate(-35deg)} 64.6875%{transform:rotate(55deg)} 66.4062%{transform:rotate(34deg)} 68.125%{transform:rotate(-58deg)} 69.8438%{transform:rotate(-35deg)} 71.5625%{transform:rotate(55deg)} 73.2812%{transform:rotate(34deg)} 75%{transform:rotate(-58deg)} 82%{transform:rotate(-17.5deg)} 90%{transform:rotate(-5.0deg)} 100%{transform:rotate(-5.0deg)}}
+  .runner-arm-r{transform-origin:0px 0px;animation:runner-arm-r-frames 6s linear 1 both}
+  @keyframes runner-arm-r-frames{0%{transform:rotate(32deg)} 10%{transform:rotate(32deg)} 20%{transform:rotate(52deg)} 21.7188%{transform:rotate(35deg)} 23.4375%{transform:rotate(-54deg)} 25.1562%{transform:rotate(-31deg)} 26.875%{transform:rotate(52deg)} 28.5938%{transform:rotate(35deg)} 30.3125%{transform:rotate(-54deg)} 32.0312%{transform:rotate(-31deg)} 33.75%{transform:rotate(52deg)} 35.4688%{transform:rotate(35deg)} 37.1875%{transform:rotate(-54deg)} 38.9062%{transform:rotate(-31deg)} 40.625%{transform:rotate(52deg)} 42.3438%{transform:rotate(35deg)} 44.0625%{transform:rotate(-54deg)} 45.7812%{transform:rotate(-31deg)} 47.5%{transform:rotate(52deg)} 49.2188%{transform:rotate(35deg)} 50.9375%{transform:rotate(-54deg)} 52.6562%{transform:rotate(-31deg)} 54.375%{transform:rotate(52deg)} 56.0938%{transform:rotate(35deg)} 57.8125%{transform:rotate(-54deg)} 59.5312%{transform:rotate(-31deg)} 61.25%{transform:rotate(52deg)} 62.9688%{transform:rotate(35deg)} 64.6875%{transform:rotate(-54deg)} 66.4062%{transform:rotate(-31deg)} 68.125%{transform:rotate(52deg)} 69.8438%{transform:rotate(35deg)} 71.5625%{transform:rotate(-54deg)} 73.2812%{transform:rotate(-31deg)} 75%{transform:rotate(52deg)} 82%{transform:rotate(17.5deg)} 90%{transform:rotate(7.3deg)} 100%{transform:rotate(7.3deg)}}
+  .runner-elbow-l{transform-origin:0px 0px;animation:runner-elbow-l-frames 6s linear 1 both}
+  @keyframes runner-elbow-l-frames{0%{transform:rotate(-50deg)} 10%{transform:rotate(-50deg)} 20%{transform:rotate(-55deg)} 21.7188%{transform:rotate(-75deg)} 23.4375%{transform:rotate(-35deg)} 25.1562%{transform:rotate(-60deg)} 26.875%{transform:rotate(-55deg)} 28.5938%{transform:rotate(-75deg)} 30.3125%{transform:rotate(-35deg)} 32.0312%{transform:rotate(-60deg)} 33.75%{transform:rotate(-55deg)} 35.4688%{transform:rotate(-75deg)} 37.1875%{transform:rotate(-35deg)} 38.9062%{transform:rotate(-60deg)} 40.625%{transform:rotate(-55deg)} 42.3438%{transform:rotate(-75deg)} 44.0625%{transform:rotate(-35deg)} 45.7812%{transform:rotate(-60deg)} 47.5%{transform:rotate(-55deg)} 49.2188%{transform:rotate(-75deg)} 50.9375%{transform:rotate(-35deg)} 52.6562%{transform:rotate(-60deg)} 54.375%{transform:rotate(-55deg)} 56.0938%{transform:rotate(-75deg)} 57.8125%{transform:rotate(-35deg)} 59.5312%{transform:rotate(-60deg)} 61.25%{transform:rotate(-55deg)} 62.9688%{transform:rotate(-75deg)} 64.6875%{transform:rotate(-35deg)} 66.4062%{transform:rotate(-60deg)} 68.125%{transform:rotate(-55deg)} 69.8438%{transform:rotate(-75deg)} 71.5625%{transform:rotate(-35deg)} 73.2812%{transform:rotate(-60deg)} 75%{transform:rotate(-55deg)} 82%{transform:rotate(-37.5deg)} 90%{transform:rotate(-8.4deg)} 100%{transform:rotate(-8.4deg)}}
+  .runner-elbow-r{transform-origin:0px 0px;animation:runner-elbow-r-frames 6s linear 1 both}
+  @keyframes runner-elbow-r-frames{0%{transform:rotate(39deg)} 10%{transform:rotate(39deg)} 20%{transform:rotate(60deg)} 21.7188%{transform:rotate(75deg)} 23.4375%{transform:rotate(38deg)} 25.1562%{transform:rotate(62deg)} 26.875%{transform:rotate(60deg)} 28.5938%{transform:rotate(75deg)} 30.3125%{transform:rotate(38deg)} 32.0312%{transform:rotate(62deg)} 33.75%{transform:rotate(60deg)} 35.4688%{transform:rotate(75deg)} 37.1875%{transform:rotate(38deg)} 38.9062%{transform:rotate(62deg)} 40.625%{transform:rotate(60deg)} 42.3438%{transform:rotate(75deg)} 44.0625%{transform:rotate(38deg)} 45.7812%{transform:rotate(62deg)} 47.5%{transform:rotate(60deg)} 49.2188%{transform:rotate(75deg)} 50.9375%{transform:rotate(38deg)} 52.6562%{transform:rotate(62deg)} 54.375%{transform:rotate(60deg)} 56.0938%{transform:rotate(75deg)} 57.8125%{transform:rotate(38deg)} 59.5312%{transform:rotate(62deg)} 61.25%{transform:rotate(60deg)} 62.9688%{transform:rotate(75deg)} 64.6875%{transform:rotate(38deg)} 66.4062%{transform:rotate(62deg)} 68.125%{transform:rotate(60deg)} 69.8438%{transform:rotate(75deg)} 71.5625%{transform:rotate(38deg)} 73.2812%{transform:rotate(62deg)} 75%{transform:rotate(60deg)} 82%{transform:rotate(37.5deg)} 90%{transform:rotate(8.4deg)} 100%{transform:rotate(8.4deg)}}
+  .runner-thigh-l{transform-origin:0px 0px;animation:runner-thigh-l-frames 6s linear 1 both}
+  @keyframes runner-thigh-l-frames{0%{transform:rotate(-28deg)} 10%{transform:rotate(-28deg)} 20%{transform:rotate(-50deg)} 21.7188%{transform:rotate(-37deg)} 23.4375%{transform:rotate(39deg)} 25.1562%{transform:rotate(31deg)} 26.875%{transform:rotate(-50deg)} 28.5938%{transform:rotate(-37deg)} 30.3125%{transform:rotate(39deg)} 32.0312%{transform:rotate(31deg)} 33.75%{transform:rotate(-50deg)} 35.4688%{transform:rotate(-37deg)} 37.1875%{transform:rotate(39deg)} 38.9062%{transform:rotate(31deg)} 40.625%{transform:rotate(-50deg)} 42.3438%{transform:rotate(-37deg)} 44.0625%{transform:rotate(39deg)} 45.7812%{transform:rotate(31deg)} 47.5%{transform:rotate(-50deg)} 49.2188%{transform:rotate(-37deg)} 50.9375%{transform:rotate(39deg)} 52.6562%{transform:rotate(31deg)} 54.375%{transform:rotate(-50deg)} 56.0938%{transform:rotate(-37deg)} 57.8125%{transform:rotate(39deg)} 59.5312%{transform:rotate(31deg)} 61.25%{transform:rotate(-50deg)} 62.9688%{transform:rotate(-37deg)} 64.6875%{transform:rotate(39deg)} 66.4062%{transform:rotate(31deg)} 68.125%{transform:rotate(-50deg)} 69.8438%{transform:rotate(-37deg)} 71.5625%{transform:rotate(39deg)} 73.2812%{transform:rotate(31deg)} 75%{transform:rotate(-50deg)} 82%{transform:rotate(-18.5deg)} 90%{transform:rotate(-4.5deg)} 100%{transform:rotate(-4.5deg)}}
+  .runner-thigh-r{transform-origin:0px 0px;animation:runner-thigh-r-frames 6s linear 1 both}
+  @keyframes runner-thigh-r-frames{0%{transform:rotate(32deg)} 10%{transform:rotate(32deg)} 20%{transform:rotate(39deg)} 21.7188%{transform:rotate(31deg)} 23.4375%{transform:rotate(-50deg)} 25.1562%{transform:rotate(-37deg)} 26.875%{transform:rotate(39deg)} 28.5938%{transform:rotate(31deg)} 30.3125%{transform:rotate(-50deg)} 32.0312%{transform:rotate(-37deg)} 33.75%{transform:rotate(39deg)} 35.4688%{transform:rotate(31deg)} 37.1875%{transform:rotate(-50deg)} 38.9062%{transform:rotate(-37deg)} 40.625%{transform:rotate(39deg)} 42.3438%{transform:rotate(31deg)} 44.0625%{transform:rotate(-50deg)} 45.7812%{transform:rotate(-37deg)} 47.5%{transform:rotate(39deg)} 49.2188%{transform:rotate(31deg)} 50.9375%{transform:rotate(-50deg)} 52.6562%{transform:rotate(-37deg)} 54.375%{transform:rotate(39deg)} 56.0938%{transform:rotate(31deg)} 57.8125%{transform:rotate(-50deg)} 59.5312%{transform:rotate(-37deg)} 61.25%{transform:rotate(39deg)} 62.9688%{transform:rotate(31deg)} 64.6875%{transform:rotate(-50deg)} 66.4062%{transform:rotate(-37deg)} 68.125%{transform:rotate(39deg)} 69.8438%{transform:rotate(31deg)} 71.5625%{transform:rotate(-50deg)} 73.2812%{transform:rotate(-37deg)} 75%{transform:rotate(39deg)} 82%{transform:rotate(15.5deg)} 90%{transform:rotate(5.0deg)} 100%{transform:rotate(5.0deg)}}
+  .runner-shin-l{transform-origin:0px 0px;animation:runner-shin-l-frames 6s linear 1 both}
+  @keyframes runner-shin-l-frames{0%{transform:rotate(62deg)} 10%{transform:rotate(62deg)} 20%{transform:rotate(6deg)} 21.7188%{transform:rotate(58deg)} 23.4375%{transform:rotate(-42deg)} 25.1562%{transform:rotate(-65deg)} 26.875%{transform:rotate(6deg)} 28.5938%{transform:rotate(58deg)} 30.3125%{transform:rotate(-42deg)} 32.0312%{transform:rotate(-65deg)} 33.75%{transform:rotate(6deg)} 35.4688%{transform:rotate(58deg)} 37.1875%{transform:rotate(-42deg)} 38.9062%{transform:rotate(-65deg)} 40.625%{transform:rotate(6deg)} 42.3438%{transform:rotate(58deg)} 44.0625%{transform:rotate(-42deg)} 45.7812%{transform:rotate(-65deg)} 47.5%{transform:rotate(6deg)} 49.2188%{transform:rotate(58deg)} 50.9375%{transform:rotate(-42deg)} 52.6562%{transform:rotate(-65deg)} 54.375%{transform:rotate(6deg)} 56.0938%{transform:rotate(58deg)} 57.8125%{transform:rotate(-42deg)} 59.5312%{transform:rotate(-65deg)} 61.25%{transform:rotate(6deg)} 62.9688%{transform:rotate(58deg)} 64.6875%{transform:rotate(-42deg)} 66.4062%{transform:rotate(-65deg)} 68.125%{transform:rotate(6deg)} 69.8438%{transform:rotate(58deg)} 71.5625%{transform:rotate(-42deg)} 73.2812%{transform:rotate(-65deg)} 75%{transform:rotate(6deg)} 82%{transform:rotate(29.0deg)} 90%{transform:rotate(2.8deg)} 100%{transform:rotate(2.8deg)}}
+  .runner-shin-r{transform-origin:0px 0px;animation:runner-shin-r-frames 6s linear 1 both}
+  @keyframes runner-shin-r-frames{0%{transform:rotate(-55deg)} 10%{transform:rotate(-55deg)} 20%{transform:rotate(-42deg)} 21.7188%{transform:rotate(-65deg)} 23.4375%{transform:rotate(6deg)} 25.1562%{transform:rotate(58deg)} 26.875%{transform:rotate(-42deg)} 28.5938%{transform:rotate(-65deg)} 30.3125%{transform:rotate(6deg)} 32.0312%{transform:rotate(58deg)} 33.75%{transform:rotate(-42deg)} 35.4688%{transform:rotate(-65deg)} 37.1875%{transform:rotate(6deg)} 38.9062%{transform:rotate(58deg)} 40.625%{transform:rotate(-42deg)} 42.3438%{transform:rotate(-65deg)} 44.0625%{transform:rotate(6deg)} 45.7812%{transform:rotate(58deg)} 47.5%{transform:rotate(-42deg)} 49.2188%{transform:rotate(-65deg)} 50.9375%{transform:rotate(6deg)} 52.6562%{transform:rotate(58deg)} 54.375%{transform:rotate(-42deg)} 56.0938%{transform:rotate(-65deg)} 57.8125%{transform:rotate(6deg)} 59.5312%{transform:rotate(58deg)} 61.25%{transform:rotate(-42deg)} 62.9688%{transform:rotate(-65deg)} 64.6875%{transform:rotate(6deg)} 66.4062%{transform:rotate(58deg)} 68.125%{transform:rotate(-42deg)} 69.8438%{transform:rotate(-65deg)} 71.5625%{transform:rotate(6deg)} 73.2812%{transform:rotate(58deg)} 75%{transform:rotate(-42deg)} 82%{transform:rotate(-32.5deg)} 90%{transform:rotate(-7.8deg)} 100%{transform:rotate(-7.8deg)}}
+  .runner-travel{animation:runner-traverse 6s linear 1 both}
+  @keyframes runner-traverse{0%,10%{transform:translate(-175px,0)}20%{transform:translate(-107px,0)}75%{transform:translate(237px,0)}90%,100%{transform:translate(268px,0)}}
+  .runner-bob{animation:runner-bob-frames 6s linear 1 both}
+  .runner-lean{transform-origin:2px 6px;animation:runner-lean-frames 6s linear 1 both}
+  @keyframes runner-lean-frames{0%,10%{transform:rotate(-9deg)}20%{transform:rotate(17deg)}75%{transform:rotate(13deg)}90%{transform:rotate(3deg)}100%{transform:rotate(0deg)}}
+  .runner-speed{animation:runner-speed-frames 6s linear 1 both}
+  @keyframes runner-speed-frames{0%,10%{opacity:0}14%{opacity:.85}27%,75%{opacity:.58}90%,100%{opacity:0}}
+  .runner-shadow{transform-origin:0px 27px;animation:runner-shadow-frames 6s linear 1 both}
+  @keyframes runner-shadow-frames{0%,10%{transform:scale(1.12,1)}20%{transform:scale(.8,1)}75%{transform:scale(.95,1)}100%{transform:scale(1,1)}}
+  @keyframes runner-bob-frames{0%{transform:translateY(0px)} 10%{transform:translateY(3px)} 20%{transform:translateY(-3px)} 21.7188%{transform:translateY(1.5px)} 23.4375%{transform:translateY(-2px)} 25.1562%{transform:translateY(0.5px)} 26.875%{transform:translateY(-1px)} 28.5938%{transform:translateY(1.5px)} 30.3125%{transform:translateY(-2px)} 32.0312%{transform:translateY(0.5px)} 33.75%{transform:translateY(-1px)} 35.4688%{transform:translateY(1.5px)} 37.1875%{transform:translateY(-2px)} 38.9062%{transform:translateY(0.5px)} 40.625%{transform:translateY(-1px)} 42.3438%{transform:translateY(1.5px)} 44.0625%{transform:translateY(-2px)} 45.7812%{transform:translateY(0.5px)} 47.5%{transform:translateY(-1px)} 49.2188%{transform:translateY(1.5px)} 50.9375%{transform:translateY(-2px)} 52.6562%{transform:translateY(0.5px)} 54.375%{transform:translateY(-1px)} 56.0938%{transform:translateY(1.5px)} 57.8125%{transform:translateY(-2px)} 59.5312%{transform:translateY(0.5px)} 61.25%{transform:translateY(-1px)} 62.9688%{transform:translateY(1.5px)} 64.6875%{transform:translateY(-2px)} 66.4062%{transform:translateY(0.5px)} 68.125%{transform:translateY(-1px)} 69.8438%{transform:translateY(1.5px)} 71.5625%{transform:translateY(-2px)} 73.2812%{transform:translateY(0.5px)} 75%{transform:translateY(-1px)} 82%{transform:translateY(1px)} 90%{transform:translateY(0px)} 100%{transform:translateY(0px)}}
+  @media (prefers-reduced-motion:reduce){
+  .run,.spin,.route,.target,.elevated-field{animation:none!important}
+  .route{stroke-dashoffset:0}.target{opacity:1}
+  .runner-travel,.runner-bob,.runner-lean,.runner-speed,.runner-shadow,
+  .runner-arm-l,.runner-arm-r,.runner-elbow-l,.runner-elbow-r,
+  .runner-thigh-l,.runner-thigh-r,.runner-shin-l,.runner-shin-r{animation:none!important}
+  .runner-travel{transform:translate(55px,0)}
+  .runner-bob{transform:translateY(-1px)}
+  .runner-lean{transform:rotate(11deg)}
+  .runner-arm-l{transform:rotate(-48deg)}
+  .runner-arm-r{transform:rotate(47deg)}
+  .runner-elbow-l{transform:rotate(-55deg)}
+  .runner-elbow-r{transform:rotate(60deg)}
+  .runner-thigh-l{transform:rotate(-43deg)}
+  .runner-thigh-r{transform:rotate(33deg)}
+  .runner-shin-l{transform:rotate(7deg)}
+  .runner-shin-r{transform:rotate(-38deg)}
+  .runner-speed{opacity:0}
   }
 </style>
 <g clip-path="url(#frame)">
@@ -50,6 +91,37 @@
   <text x="53" y="218" fill="#FFFFFF" font-family="Arial,Helvetica,sans-serif" font-size="31" font-weight="700" letter-spacing="-.4">Pixels, products &amp;</text>
   <text x="57" y="256" fill="#614B1C" font-family="Arial,Helvetica,sans-serif" font-size="31" font-weight="700" letter-spacing="-.4">the beautiful game.</text>
   <text x="53" y="252" fill="#F0C444" font-family="Arial,Helvetica,sans-serif" font-size="31" font-weight="700" letter-spacing="-.4">the beautiful game.</text>
+  <!-- Six-second articulated runner, isolated from original hero geometry. -->
+  <g aria-hidden="true">
+    <path d="M77 340H619" stroke="#244365" stroke-width="1.4" stroke-linecap="round"/>
+    <path d="M77 340H183" stroke="#397BC9" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M604 333V346 M613 336V343" stroke="#F0C444" stroke-width="1.5" opacity=".75"/>
+    <g transform="translate(306 311)"><g class="runner-travel">
+ <ellipse class="runner-shadow" cy="27" rx="18" ry="2.7" fill="#020914" opacity=".65"/>
+ <g class="runner-speed" stroke="#7FB9FF" stroke-width="1.5" stroke-linecap="round" fill="none"><path d="M-22 -17H-40" opacity=".5" fill="none"/><path d="M-23 -8H-34" opacity=".35" fill="none"/></g>
+ <g class="runner-bob"><g class="runner-lean">
+  <g transform="translate(0 -7)"><g class="runner-arm-r">
+    <path d="M0 0L10 9" stroke="#7FB9FF" stroke-width="3.4" stroke-linecap="round" fill="none"/>
+    <g transform="translate(10 9)"><g class="runner-elbow-r"><path d="M0 0L7 7" stroke="#7FB9FF" stroke-width="3.2" stroke-linecap="round" fill="none"/><circle cx="7" cy="7" r="1.9" fill="#F7FAFE"/></g></g>
+  </g></g>
+  <g transform="translate(2 6)"><g class="runner-thigh-r">
+    <path d="M0 0V12" stroke="#7FB9FF" stroke-width="3.8" stroke-linecap="round" fill="none"/>
+    <g transform="translate(0 12)"><g class="runner-shin-r"><path d="M0 0V10" stroke="#7FB9FF" stroke-width="3.4" stroke-linecap="round" fill="none"/><path d="M0 10H7" stroke="#F8FAFC" stroke-width="2.9" stroke-linecap="round" fill="none"/></g></g>
+  </g></g>
+  <path d="M0 -12Q1 -3 2 6" stroke="#F8FAFC" stroke-width="4.3" stroke-linecap="round" fill="none"/>
+  <circle cy="-23" r="9" fill="#10243B" stroke="#F8FAFC" stroke-width="3"/>
+  <path d="M-1 -27L7 -26" stroke="#F0C444" stroke-width="2" stroke-linecap="round" fill="none"/>
+  <g transform="translate(0 -7)"><g class="runner-arm-l">
+    <path d="M0 0L-9 9" stroke="#F0C444" stroke-width="3.7" stroke-linecap="round" fill="none"/>
+    <g transform="translate(-9 9)"><g class="runner-elbow-l"><path d="M0 0L-7 6" stroke="#F0C444" stroke-width="3.2" stroke-linecap="round" fill="none"/><circle cx="-7" cy="6" r="1.9" fill="#F8FAFC"/></g></g>
+  </g></g>
+  <g transform="translate(2 6)"><g class="runner-thigh-l">
+    <path d="M0 0V12" stroke="#F8FAFC" stroke-width="3.8" stroke-linecap="round" fill="none"/>
+    <g transform="translate(0 12)"><g class="runner-shin-l"><path d="M0 0V10" stroke="#F8FAFC" stroke-width="3.4" stroke-linecap="round" fill="none"/><path d="M0 10H7" stroke="#F0C444" stroke-width="2.9" stroke-linecap="round" fill="none"/></g></g>
+  </g></g>
+ </g></g>
+</g></g>
+  </g>
   <!-- Elevated tactical field: cast shadow, stacked metal edge, lit face. -->
   <rect x="714" y="110" width="211" height="224" rx="15" fill="#000510" opacity=".78" filter="url(#depthBlur)"/>
   <path d="M704 306 L916 306 L926 319 L714 319 Z" fill="#152E4B"/>
