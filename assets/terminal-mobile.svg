@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 344" width="390" height="344" role="img" aria-labelledby="terminal-title terminal-desc">
+<title id="terminal-title">fatalmonk — current work</title>
+<desc id="terminal-desc">Four shallow, elevated terminal entries for Lucky Store, KTL, StitchOS in development, and software engineering.</desc>
+<rect x=".5" y=".5" width="389" height="343" rx="14" fill="#0E1B2B" stroke="#263E5C"/>
+<path d="M14 1H376Q389 1 389 14V39H1V14Q1 1 14 1" fill="#16283F"/>
+<path d="M1 39H389" stroke="#263E5C"/>
+<circle cx="19" cy="20" r="5" fill="#F0C444"/><circle cx="36" cy="20" r="5" fill="#034694"/><circle cx="53" cy="20" r="5" fill="#334E68"/>
+<text x="195" y="24" text-anchor="middle" font-family="Menlo,Consolas,monospace" font-size="11" fill="#B3C5D9">fatalmonk — current work</text>
+<text x="20" y="68" font-family="Menlo,Consolas,monospace" font-size="12.5" fill="#F0C444">❯ <tspan fill="#F8FAFC">./status --overview</tspan></text>
+<path d="M20 77H370" stroke="#263E5C"/>
+<!-- Raised entry 01: ambient cast shadow, extrusion, bezel and top-edge highlight. -->
+<g>
+  <rect x="21" y="91" width="345" height="42" rx="8" fill="#020811" opacity=".72"/>
+  <path d="M18 122H359L366 129H25Z" fill="#102B46"/>
+  <path d="M359 85L366 92V129L359 122Z" fill="#0A1B2F"/>
+  <rect x="14" y="84" width="345" height="42" rx="8" fill="#162C44" stroke="#42678B" stroke-width="1"/>
+  <path d="M24 85H347" stroke="#80B6EA" stroke-width="1" opacity=".52"/>
+  <path d="M24 125H350" stroke="#081A2E" stroke-width=".8" opacity=".65"/>
+  <text x="28" y="100" font-family="Menlo,Consolas,monospace" font-size="11" fill="#9BB3CE">01</text>
+  <text x="63" y="100" font-family="Menlo,Consolas,monospace" font-size="13.5" fill="#38BDF8">lucky-store</text>
+  <text x="63" y="118" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#DFEAF5">Storefront, POS, inventory workflows</text>
+</g>
+<!-- Raised entry 02: ambient cast shadow, extrusion, bezel and top-edge highlight. -->
+<g>
+  <rect x="21" y="145" width="345" height="42" rx="8" fill="#020811" opacity=".72"/>
+  <path d="M18 176H359L366 183H25Z" fill="#102B46"/>
+  <path d="M359 139L366 146V183L359 176Z" fill="#0A1B2F"/>
+  <rect x="14" y="138" width="345" height="42" rx="8" fill="#162C44" stroke="#42678B" stroke-width="1"/>
+  <path d="M24 139H347" stroke="#80B6EA" stroke-width="1" opacity=".52"/>
+  <path d="M24 179H350" stroke="#081A2E" stroke-width=".8" opacity=".65"/>
+  <text x="28" y="154" font-family="Menlo,Consolas,monospace" font-size="11" fill="#9BB3CE">02</text>
+  <text x="63" y="154" font-family="Menlo,Consolas,monospace" font-size="13.5" fill="#38BDF8">ktl-textile</text>
+  <text x="63" y="172" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#DFEAF5">RMG operations and production analysis</text>
+</g>
+<!-- Raised entry 03: ambient cast shadow, extrusion, bezel and top-edge highlight. -->
+<g>
+  <rect x="21" y="200" width="345" height="42" rx="8" fill="#020811" opacity=".72"/>
+  <path d="M18 231H359L366 238H25Z" fill="#102B46"/>
+  <path d="M359 194L366 201V238L359 231Z" fill="#0A1B2F"/>
+  <rect x="14" y="193" width="345" height="42" rx="8" fill="#162C44" stroke="#42678B" stroke-width="1"/>
+  <path d="M24 194H347" stroke="#80B6EA" stroke-width="1" opacity=".52"/>
+  <path d="M24 234H350" stroke="#081A2E" stroke-width=".8" opacity=".65"/>
+  <text x="28" y="209" font-family="Menlo,Consolas,monospace" font-size="11" fill="#9BB3CE">03</text>
+  <text x="63" y="209" font-family="Menlo,Consolas,monospace" font-size="13.5" fill="#F0C444">stitch-os</text>
+  <text x="63" y="227" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#DFEAF5">In development · RFID and traceability</text>
+</g>
+<!-- Raised entry 04: ambient cast shadow, extrusion, bezel and top-edge highlight. -->
+<g>
+  <rect x="21" y="255" width="345" height="42" rx="8" fill="#020811" opacity=".72"/>
+  <path d="M18 286H359L366 293H25Z" fill="#102B46"/>
+  <path d="M359 249L366 256V293L359 286Z" fill="#0A1B2F"/>
+  <rect x="14" y="248" width="345" height="42" rx="8" fill="#162C44" stroke="#42678B" stroke-width="1"/>
+  <path d="M24 249H347" stroke="#80B6EA" stroke-width="1" opacity=".52"/>
+  <path d="M24 289H350" stroke="#081A2E" stroke-width=".8" opacity=".65"/>
+  <text x="28" y="264" font-family="Menlo,Consolas,monospace" font-size="11" fill="#9BB3CE">04</text>
+  <text x="63" y="264" font-family="Menlo,Consolas,monospace" font-size="13.5" fill="#38BDF8">engineering</text>
+  <text x="63" y="282" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#DFEAF5">TypeScript · React · Next.js · Python</text>
+</g>
+<path d="M20 299H370" stroke="#263E5C"/>
+<text x="20" y="323" font-family="Menlo,Consolas,monospace" font-size="12" fill="#F0C444">❯ <tspan fill="#94A3B8">ready for next build</tspan></text>
+<rect x="219" y="311" width="7" height="14" rx="1" fill="#F0C444"/>
+</svg>
