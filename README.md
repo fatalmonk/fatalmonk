@@ -2,7 +2,7 @@
   <picture>
     <source media="(max-width: 620px)" srcset="./assets/profile-hero-mobile.svg" />
     <source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile-hero-static.svg" />
-    <img src="./assets/profile-hero-animated.svg" width="960" alt="mac.alvi raised lettering, animated stickman, and dimensional football tactics field." />
+    <img src="./assets/profile-hero-animated.svg" width="960" alt="Raised mac.alvi lettering, a running stickman, and a dimensional football tactics field." />
   </picture>
 </p>
 
@@ -16,65 +16,43 @@
   <a href="#04--elsewhere">Contact</a>
 </p>
 
-<p align="center">
-  <picture>
-    <source media="(max-width: 620px)" srcset="./assets/terminal-mobile.svg" />
-    <img src="./assets/terminal.svg" width="960" alt="Raised terminal describing Lucky Store, KTL, StitchOS and software engineering." />
-  </picture>
-</p>
-
 ## 01 / Current work
 
-I'm a **business operator and product builder** based in Chittagong, Bangladesh, working across the systems that connect retail, manufacturing, and software.
+I'm a **business operator and product builder** based in Chittagong, Bangladesh, connecting retail, manufacturing and software through practical systems.
 
 <p align="center">
   <picture>
     <source media="(max-width: 620px)" srcset="./assets/portfolio-overview-mobile-vnext.svg" />
-    <img src="./assets/portfolio-overview-vnext.svg" width="960" alt="Four disciplines, and three flagship projects: Lucky Store's public storefront and tooling; Kattali Textile's public website and analytics work; StitchOS in development." />
+    <img src="./assets/portfolio-overview-vnext.svg" width="960" alt="Four focus areas: operate, build, produce and play. Selected projects: Lucky Store — live retail storefront; Kattali Textile — public factory website and production analysis; StitchOS — RFID factory visibility in development. Read the project links and descriptions below." />
   </picture>
 </p>
 
-### [Lucky Store](https://luckystore1947.com) · Retail and operations
+**[Lucky Store](https://luckystore1947.com)** — Building a digital retail experience and the catalogue, inventory and POS tools around it. Next.js, React, Flutter and Supabase. [Source code](https://github.com/fatalmonk/luckystorePOS).
 
-**Problem:** Product discovery, catalogue, inventory and checkout need to work consistently across online and in-store operations.
+**[Kattali Textile Limited](https://www.ktlbd.com/)** — Corporate web presence and tools for interpreting factory production data. [Website code](https://github.com/fatalmonk/ktlbdOnline) · [Production analysis](https://github.com/fatalmonk/KTL-Production-Analysis).
 
-**My work:** Digital storefront and operational tooling around POS, product management, inventory and the customer experience. The public codebase includes Next.js, React, Flutter and Supabase components.
-
-**Evidence:** [Live storefront](https://luckystore1947.com) · [Public code](https://github.com/fatalmonk/luckystorePOS)
-
-### [Kattali Textile Limited](https://www.ktlbd.com/) · Factory data and digital presence
-
-**Problem:** Factory operations need more accessible production information and tools for interpreting performance.
-
-**My work:** Corporate website development and production-analysis tooling.
-
-**Evidence:** [Company website](https://www.ktlbd.com/) · [Website code](https://github.com/fatalmonk/ktlbdOnline) · [Production analysis](https://github.com/fatalmonk/KTL-Production-Analysis)
-
-### StitchOS · RFID-assisted factory visibility
-
-**Problem:** Work-in-progress and factory events are difficult to trace when records live across disconnected workflows.
-
-**My work:** Developing a garment manufacturing execution system centered on RFID event capture, work-in-progress visibility and traceable production workflows.
-
-**Status:** In development · Private codebase · No verified pilot performance claims
-
-<sub>Public links show actual sites or source repositories. They are not evidence of independently measured productivity gains.</sub>
+**StitchOS** — Developing RFID-assisted manufacturing traceability, work-in-progress visibility and factory event workflows. *In development · Private codebase.*
 
 ---
 
 ## 02 / Design & side projects
 
-**[STRYV](https://stryv-xi.vercel.app/)** · Football-inspired apparel and e-commerce. [Website](https://stryv-xi.vercel.app/) · [Code](https://github.com/fatalmonk/STRYV)
+**[STRYV](https://stryv-xi.vercel.app/)** — Football-inspired apparel and e-commerce. [Code](https://github.com/fatalmonk/STRYV).
 
-**[The Abusement Park](https://the-abusement-park.pages.dev/)** · Fantasy football archive, champions and historic seasons. [Website](https://the-abusement-park.pages.dev/) · [Code](https://github.com/fatalmonk/The-Abusement-Park)
+**[The Abusement Park](https://the-abusement-park.pages.dev/)** — Fantasy football archive, champions and historic seasons. [Code](https://github.com/fatalmonk/The-Abusement-Park).
 
-**[For the Ummah](https://github.com/fatalmonk/fortheummah)** · Puzzles and an enquiry-led shop concept. [Code](https://github.com/fatalmonk/fortheummah)
-
-<sub>Selected work includes live projects and experiments. Not every feature is production-ready.</sub>
+**[For the Ummah](https://github.com/fatalmonk/fortheummah)** — Puzzles and an enquiry-led shop concept.
 
 ---
 
 ## 03 / Tools & practice
+
+<p align="center">
+  <picture>
+    <source media="(max-width: 620px)" srcset="./assets/terminal-mobile.svg" />
+    <img src="./assets/terminal.svg" width="960" alt="Elevated engineering terminal representing Lucky Store, KTL, StitchOS, and software development." />
+  </picture>
+</p>
 
 **Interfaces and apps**
 
@@ -92,9 +70,7 @@ I'm a **business operator and product builder** based in Chittagong, Bangladesh,
 ![FastAPI](https://img.shields.io/badge/FastAPI-16283F?style=flat-square&logo=fastapi&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-16283F?style=flat-square&logo=docker&logoColor=white)
 
-Also: Tailwind CSS, Dart, Redis and GitHub Actions. Interests include bilingual commerce UX, POS workflows, production traceability, analytics, SEO and applied AI.
-
-<sub>Badges show technologies used across projects, not endorsements, certifications or partnerships.</sub>
+Also: Tailwind CSS, Dart, Redis and GitHub Actions. I focus on bilingual commerce UX, POS workflows, production traceability, analytics, SEO and applied AI.
 
 ---
 
