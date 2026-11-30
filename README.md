@@ -2,77 +2,46 @@
   <picture>
     <source media="(max-width: 620px)" srcset="./assets/profile-hero-mobile.svg" />
     <source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile-hero-static.svg" />
-    <img src="./assets/profile-hero-animated.svg" width="960" alt="mac.alvi in raised lettering, an animated running stickman below the tagline, and a raised football tactics field." />
+    <img src="./assets/profile-hero-animated.svg" width="960" alt="Raised mac.alvi lettering, a running stickman, and a dimensional football tactics field." />
   </picture>
 </p>
 
-### Where operations meet product design.
+<h3 align="center">I run businesses, build software, and improve how things get done.</h3>
+<p align="center">Retail operations · Garment manufacturing · Product engineering · Football</p>
 
-I'm a **business operator and product builder** based in Chittagong, Bangladesh. My work connects retail, ready-made garment manufacturing, and software—turning day-to-day operational problems into more useful digital experiences.
-
-**What matters to me:** clear interfaces, dependable systems, measurable improvements, and a little football along the way.
-
-[Current work](#01--current-work) · [Design projects](#02--design--side-projects) · [Tools](#03--tools--practice) · [Elsewhere](#04--elsewhere)
-
----
+<p align="center">
+  <a href="#01--current-work">Flagship work</a> ·
+  <a href="#02--design--side-projects">Side projects</a> ·
+  <a href="#03--tools--practice">Tech stack</a> ·
+  <a href="#04--elsewhere">Contact</a>
+</p>
 
 ## 01 / Current work
 
-### [Lucky Store](https://luckystore1947.com) — Retail, rebuilt
-
-A neighbourhood retail business with a growing digital storefront and operating toolkit. I'm working across the shopping experience and the less-visible systems behind it: catalogues, inventory, point of sale, and operational workflows.
-
-**Explore:** [Live storefront](https://luckystore1947.com) · [POS and storefront code](https://github.com/fatalmonk/luckystorePOS)
-
-### [Kattali Textile Limited](https://www.ktlbd.com/) — Manufacturing meets information
-
-A ready-made garment manufacturer. My work includes its company website and exploring how production data can be made clearer and more useful for factory decisions.
-
-**Explore:** [Company website](https://www.ktlbd.com/) · [Website code](https://github.com/fatalmonk/ktlbdOnline) · [Production analysis](https://github.com/fatalmonk/KTL-Production-Analysis)
-
-### StitchOS — Factory-floor visibility
-
-An in-development garment manufacturing execution system exploring RFID-assisted tracking, work-in-progress visibility, and traceable factory events.
-
-**Status:** In development · Private codebase
+I'm a **business operator and product builder** based in Chittagong, Bangladesh, connecting retail, manufacturing and software through practical systems.
 
 <p align="center">
   <picture>
-    <source media="(max-width: 620px)" srcset="./assets/terminal-mobile.svg" />
-    <img src="./assets/terminal.svg" width="960" alt="Current work across Lucky Store, KTL, StitchOS in development, and software engineering." />
+    <source media="(max-width: 620px)" srcset="./assets/portfolio-overview-mobile-vnext.svg" />
+    <img src="./assets/portfolio-overview-vnext.svg" width="960" alt="Four focus areas: operate, build, produce and play. Selected projects: Lucky Store — live retail storefront; Kattali Textile — public factory website and production analysis; StitchOS — RFID factory visibility in development. Read the project links and descriptions below." />
   </picture>
 </p>
+
+**[Lucky Store](https://luckystore1947.com)** — Building a digital retail experience and the catalogue, inventory and POS tools around it. Next.js, React, Flutter and Supabase. [Source code](https://github.com/fatalmonk/luckystorePOS).
+
+**[Kattali Textile Limited](https://www.ktlbd.com/)** — Corporate web presence and tools for interpreting factory production data. [Website code](https://github.com/fatalmonk/ktlbdOnline) · [Production analysis](https://github.com/fatalmonk/KTL-Production-Analysis).
+
+**StitchOS** — Developing RFID-assisted manufacturing traceability, work-in-progress visibility and factory event workflows. *In development · Private codebase.*
 
 ---
 
 ## 02 / Design & side projects
 
-### [STRYV](https://stryv-xi.vercel.app/) — Football × streetwear
+**[STRYV](https://stryv-xi.vercel.app/)** — Football-inspired apparel and e-commerce. [Code](https://github.com/fatalmonk/STRYV).
 
-Football-inspired apparel meets a visual-first e-commerce experience, with an emphasis on movement and a distinctive identity.
+**[The Abusement Park](https://the-abusement-park.pages.dev/)** — Fantasy football archive, champions and historic seasons. [Code](https://github.com/fatalmonk/The-Abusement-Park).
 
-[Visit website](https://stryv-xi.vercel.app/) · [View repository](https://github.com/fatalmonk/STRYV)
-
-### [The Abusement Park](https://the-abusement-park.pages.dev/) — Fantasy football archive
-
-An FPL mini-league hall of fame, with leaderboards, past champions, season histories, and plenty of nostalgia.
-
-[Visit website](https://the-abusement-park.pages.dev/) · [View repository](https://github.com/fatalmonk/The-Abusement-Park)
-
-### [For the Ummah](https://github.com/fatalmonk/fortheummah) — Puzzles & discovery
-
-An Islamic puzzle project with an enquiry-only shop experience taking shape.
-
-[View repository](https://github.com/fatalmonk/fortheummah)
-
-<sub>Selected work includes active builds and experiments. Not every feature or deployment is production-ready.</sub>
-
-<p align="center">
-  <picture>
-    <source media="(max-width: 620px)" srcset="./assets/pillars-strip-mobile.svg" />
-    <img src="./assets/pillars-strip.svg" width="960" alt="Three interests: football culture, software systems, and garment production." />
-  </picture>
-</p>
+**[For the Ummah](https://github.com/fatalmonk/fortheummah)** — Puzzles and an enquiry-led shop concept.
 
 ---
 
@@ -80,27 +49,35 @@ An Islamic puzzle project with an enquiry-only shop experience taking shape.
 
 <p align="center">
   <picture>
-    <source media="(max-width: 620px)" srcset="./assets/technology-stack-mobile.svg" />
-    <img src="./assets/technology-stack.svg" width="960" alt="Three technology stacks: interfaces, services, and data and edge." />
+    <source media="(max-width: 620px)" srcset="./assets/terminal-mobile.svg" />
+    <img src="./assets/terminal.svg" width="960" alt="Elevated engineering terminal representing Lucky Store, KTL, StitchOS, and software development." />
   </picture>
 </p>
 
-**Languages & interfaces**
+**Interfaces and apps**
 
-![TypeScript](https://img.shields.io/badge/TypeScript-16283F?style=flat-square&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-16283F?style=flat-square&logo=react&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-16283F?style=flat-square&logo=nextdotjs&logoColor=white) ![Python](https://img.shields.io/badge/Python-16283F?style=flat-square&logo=python&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-16283F?style=flat-square&logo=flutter&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-16283F?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-16283F?style=flat-square&logo=react&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-16283F?style=flat-square&logo=nextdotjs&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-16283F?style=flat-square&logo=flutter&logoColor=white)
+![Python](https://img.shields.io/badge/Python-16283F?style=flat-square&logo=python&logoColor=white)
 
-**Services & infrastructure**
+**Data and infrastructure**
 
-![FastAPI](https://img.shields.io/badge/FastAPI-16283F?style=flat-square&logo=fastapi&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16283F?style=flat-square&logo=postgresql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-16283F?style=flat-square&logo=supabase&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-16283F?style=flat-square&logo=docker&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-16283F?style=flat-square&logo=cloudflare&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-16283F?style=flat-square&logo=supabase&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16283F?style=flat-square&logo=postgresql&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-16283F?style=flat-square&logo=cloudflare&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-16283F?style=flat-square&logo=fastapi&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-16283F?style=flat-square&logo=docker&logoColor=white)
 
-I also work with **Tailwind CSS, Dart, Redis, and GitHub Actions**, with particular interest in bilingual retail UX, reliable POS workflows, production traceability, analytics, SEO, and applied AI.
-
-<sub>Badges show technologies used across projects—not certifications, partnerships, or endorsements. Badge format inspired by [Badges4-README.md-Profile](https://github.com/alexandresanlim/Badges4-README.md-Profile).</sub>
+Also: Tailwind CSS, Dart, Redis and GitHub Actions. I focus on bilingual commerce UX, POS workflows, production traceability, analytics, SEO and applied AI.
 
 ---
 
 ## 04 / Elsewhere
 
-[All repositories](https://github.com/fatalmonk?tab=repositories) · [Lucky Store](https://luckystore1947.com) · [KTL](https://www.ktlbd.com/) · [STRYV](https://stryv-xi.vercel.app/)
+**Working on retail, manufacturing, operations software or product design?**
 
-<sub>with &lt;3 from Chittagong</sub>
+[Email](mailto:anwar.alvi18@gmail.com) · [All repositories](https://github.com/fatalmonk?tab=repositories)
+
+<sub>Pixels, products &amp; the beautiful game. Chittagong, Bangladesh.</sub>
