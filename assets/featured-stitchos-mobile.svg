@@ -1,18 +1,30 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="320" height="104" viewBox="0 0 320 104" role="img" aria-labelledby="title desc">
   <title id="title">Conceptual StitchOS workflow</title>
   <desc id="desc">An RFID scan becomes a production event that helps track work in progress. This is a concept, not a live system diagram.</desc>
-  <rect x="0.5" y="0.5" width="319" height="103" fill="#17231F" stroke="#364E46"/>
+  <defs>
+    <linearGradient id="panel-face" x1="0" y1="0" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#23342E"/>
+      <stop offset="1" stop-color="#131F1B"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="1.5" width="319" height="102" rx="7" fill="#0D1814"/>
+  <rect x="0.5" y="0.5" width="319" height="101.5" rx="7" fill="url(#panel-face)" stroke="#3F594F"/>
+  <path d="M8 2.5H312" fill="none" stroke="#94BFAE" stroke-opacity=".23" stroke-linecap="round"/>
   <path d="M79 38H133" fill="none" stroke="#678E80" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
   <path d="M103 34l5 4-5 4" fill="none" stroke="#9ACBB6" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
   <path d="M187 38H241" fill="none" stroke="#678E80" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
   <path d="M211 34l5 4-5 4" fill="none" stroke="#9ACBB6" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
   <g transform="translate(52 38)">
-  <path d="M-17 -7L-7 -17H12V13H-17Z" fill="none" stroke="#9ACBB6" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M-17 -7L-7 -17H12V13H-17Z" transform="translate(1.6 2)" fill="#0A1511" opacity=".65"/>
+  <path d="M-17 -7L-7 -17H12V13H-17Z" fill="#294438" stroke="#9ACBB6" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M-7 -15H9" fill="none" stroke="#CBEDDC" stroke-opacity=".36" stroke-linecap="round"/>
   <circle cx="-8" cy="-8" r="2" fill="#9ACBB6"/>
   <path d="M16 -14Q24 -2 16 9M20 -17Q30 -2 20 12" fill="none" stroke="#9ACBB6" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
   </g>
   <g transform="translate(160 38)">
-  <rect x="-15" y="-15" width="30" height="29" rx="3" fill="none" stroke="#9ACBB6"/>
+  <rect x="-13.5" y="-13" width="30" height="29" rx="3" fill="#0A1511" opacity=".66"/>
+  <rect x="-15" y="-15" width="30" height="29" rx="3" fill="#263E35" stroke="#9ACBB6"/>
+  <path d="M-11 -13H11" fill="none" stroke="#CBEDDC" stroke-opacity=".33" stroke-linecap="round"/>
   <circle cx="-8" cy="-7" r="1.5" fill="#9ACBB6"/>
   <path d="M-2 -7h10" fill="none" stroke="#9ACBB6" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
   <circle cx="-8" cy="0" r="1.5" fill="#9ACBB6"/>
@@ -21,11 +33,17 @@
   <path d="M-2 7h10" fill="none" stroke="#9ACBB6" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
   </g>
   <g transform="translate(268 38)">
-  <rect x="-15" y="-12" width="8" height="22" fill="none" stroke="#9ACBB6"/>
+  <rect x="-14" y="-10.5" width="8" height="22" fill="#0A1511" opacity=".65"/>
+  <rect x="-15" y="-12" width="8" height="22" fill="#263E35" stroke="#9ACBB6"/>
+  <path d="M-13.5 -10.5h5" fill="none" stroke="#CBEDDC" stroke-opacity=".32" stroke-linecap="round"/>
   <path d="M-13 4h4" fill="none" stroke="#9ACBB6" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="-3" y="-10.5" width="8" height="22" fill="#0A1511" opacity=".65"/>
   <rect x="-4" y="-12" width="8" height="22" fill="#315149" stroke="#9ACBB6"/>
+  <path d="M-2.5 -10.5h5" fill="none" stroke="#CBEDDC" stroke-opacity=".32" stroke-linecap="round"/>
   <path d="M-2 4h4" fill="none" stroke="#9ACBB6" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
-  <rect x="7" y="-12" width="8" height="22" fill="none" stroke="#9ACBB6"/>
+  <rect x="8" y="-10.5" width="8" height="22" fill="#0A1511" opacity=".65"/>
+  <rect x="7" y="-12" width="8" height="22" fill="#263E35" stroke="#9ACBB6"/>
+  <path d="M8.5 -10.5h5" fill="none" stroke="#CBEDDC" stroke-opacity=".32" stroke-linecap="round"/>
   <path d="M9 4h4" fill="none" stroke="#9ACBB6" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
   </g>
   <text x="52" y="72" text-anchor="middle" fill="#9ACBB6" font-family="system-ui, sans-serif" font-size="16" font-weight="600">RFID<tspan x="52" dy="16">scan</tspan></text>

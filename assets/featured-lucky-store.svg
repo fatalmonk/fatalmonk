@@ -1,21 +1,42 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="150" viewBox="0 0 960 150" role="img" aria-labelledby="title desc">
   <title id="title">Product to counter</title>
   <desc id="desc">Catalogue blocks and a point-of-sale receipt show the connection between product inventory and checkout.</desc>
-  <rect x="0" y="0" width="960" height="150" fill="#191B1E"/>
-  <rect x="0" y="0" width="266" height="150" fill="#222224"/>
+  <defs>
+    <linearGradient id="panel-face" x1="0" y1="0" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#24272B"/>
+      <stop offset="1" stop-color="#15171A"/>
+    </linearGradient>
+    <clipPath id="panel-clip">
+      <rect x="1" y="1" width="958" height="145.5" rx="10"/>
+    </clipPath>
+  </defs>
+  <rect x="0.5" y="1.5" width="959" height="148" rx="10" fill="#0E1013"/>
+  <rect x="0.5" y="0.5" width="959" height="146.5" rx="10" fill="url(#panel-face)" stroke="#34383D"/>
+  <rect x="1" y="1" width="266" height="145.5" fill="#594625" fill-opacity=".14" clip-path="url(#panel-clip)"/>
+  <path d="M11 2.5H949" fill="none" stroke="#CAB675" stroke-opacity=".23" stroke-linecap="round"/>
   <path d="M16 27H944 M16 122H944" fill="none" stroke="#4B4330" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
   <text x="16" y="22" text-anchor="start" fill="#F0C444" font-family="ui-monospace, monospace" font-size="15">PRODUCT TO COUNTER</text>
   <text x="16" y="139" text-anchor="start" fill="#E2C67F" font-family="ui-monospace, monospace" font-size="15">CATALOGUE / INVENTORY / POS</text>
   <rect x="459" y="51" width="17" height="17" rx="2" fill="#F0C444"/>
+  <path d="M461 52h13" fill="none" stroke="#FFF0BE" stroke-opacity=".34" stroke-linecap="round"/>
   <rect x="485" y="51" width="17" height="17" rx="2" fill="#A5853C"/>
+  <path d="M487 52h13" fill="none" stroke="#FFF0BE" stroke-opacity=".19" stroke-linecap="round"/>
   <rect x="511" y="51" width="17" height="17" rx="2" fill="#6A562E"/>
+  <path d="M513 52h13" fill="none" stroke="#FFF0BE" stroke-opacity=".19" stroke-linecap="round"/>
   <rect x="537" y="51" width="17" height="17" rx="2" fill="#353025" stroke="#F0C444"/>
+  <path d="M539 52h13" fill="none" stroke="#FFF0BE" stroke-opacity=".19" stroke-linecap="round"/>
   <rect x="459" y="77" width="17" height="17" rx="2" fill="#F0C444"/>
+  <path d="M461 78h13" fill="none" stroke="#FFF0BE" stroke-opacity=".34" stroke-linecap="round"/>
   <rect x="485" y="77" width="17" height="17" rx="2" fill="#A5853C"/>
+  <path d="M487 78h13" fill="none" stroke="#FFF0BE" stroke-opacity=".19" stroke-linecap="round"/>
   <rect x="511" y="77" width="17" height="17" rx="2" fill="#6A562E"/>
+  <path d="M513 78h13" fill="none" stroke="#FFF0BE" stroke-opacity=".19" stroke-linecap="round"/>
   <rect x="537" y="77" width="17" height="17" rx="2" fill="#353025" stroke="#F0C444"/>
+  <path d="M539 78h13" fill="none" stroke="#FFF0BE" stroke-opacity=".19" stroke-linecap="round"/>
   <path d="M567 74h29m-7-5 7 5-7 5" fill="none" stroke="#F0C444" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="612" y="46" width="52" height="63" rx="3" fill="#100F0B" opacity=".65"/>
   <rect x="610" y="43" width="52" height="63" rx="3" fill="#F0C444"/>
+  <path d="M614 44.5h44" fill="none" stroke="#FFF0BE" stroke-opacity=".51" stroke-linecap="round"/>
   <path d="M617 51h38" fill="none" stroke="#6A562E" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
   <path d="M616 69v13" fill="none" stroke="#191B1E" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
   <path d="M620.56 69v13" fill="none" stroke="#191B1E" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
