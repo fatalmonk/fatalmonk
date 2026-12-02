@@ -6,7 +6,7 @@
   </picture>
 </p>
 
-I build software for shops and factories in Chittagong.
+I’m a business leader and product builder in Chittagong, Bangladesh. I work across retail and garment manufacturing, building software for day-to-day operations.
 
 [Current work](#01--current-work) · [Design projects](#02--design--side-projects) · [Tools](#03--tools--practice) · [Elsewhere](#04--elsewhere)
 
@@ -97,12 +97,17 @@ An Islamic puzzle project with an enquiry-only shop experience taking shape.
   </picture>
 </p>
 
+<details>
+<summary>Technology stack illustration</summary>
+
 <p align="center">
   <picture>
     <source media="(max-width: 620px)" srcset="./assets/technology-stack-mobile.svg" />
     <img src="./assets/technology-stack.svg" width="960" alt="Three technology stacks: interfaces, services, and data and edge." />
   </picture>
 </p>
+
+</details>
 
 **Languages & interfaces**
 
