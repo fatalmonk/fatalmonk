@@ -23,7 +23,7 @@ I’m a business leader and product builder in Chittagong, Bangladesh. I work ac
 
 ### Lucky Store
 
-The online shop, and the catalogue, inventory and point of sale behind it.
+Lucky Store brings neighbourhood grocery retail in Chittagong online through a digital storefront and local delivery. I build the systems behind the shopping experience, from the product catalogue and stock visibility to in-store checkout.
 
 [Live storefront](https://luckystore1947.com) · [POS and storefront code](https://github.com/fatalmonk/luckystorePOS)
 
@@ -36,7 +36,7 @@ The online shop, and the catalogue, inventory and point of sale behind it.
 
 ### Kattali Textile Limited
 
-A public company site and production analysis for a garment manufacturer.
+KTL is a Bangladeshi ready-made garment manufacturer and exporter. My work spans its public website and production analytics that make factory output and efficiency easier to assess.
 
 [Company site](https://www.ktlbd.com/) · [Website code](https://github.com/fatalmonk/ktlbdOnline) · [Production analysis](https://github.com/fatalmonk/KTL-Production-Analysis)
 

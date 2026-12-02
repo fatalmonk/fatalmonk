@@ -5,7 +5,7 @@
   <rect x="0" y="0" width="266" height="150" fill="#222224"/>
   <path d="M16 27H944 M16 122H944" fill="none" stroke="#4B4330" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
   <text x="16" y="22" text-anchor="start" fill="#F0C444" font-family="ui-monospace, monospace" font-size="15">PRODUCT TO COUNTER</text>
-  <text x="16" y="139" text-anchor="start" fill="#E2C67F" font-family="ui-monospace, monospace" font-size="13">CATALOGUE / INVENTORY / POS</text>
+  <text x="16" y="139" text-anchor="start" fill="#E2C67F" font-family="ui-monospace, monospace" font-size="15">CATALOGUE / INVENTORY / POS</text>
   <rect x="459" y="51" width="17" height="17" rx="2" fill="#F0C444"/>
   <rect x="485" y="51" width="17" height="17" rx="2" fill="#A5853C"/>
   <rect x="511" y="51" width="17" height="17" rx="2" fill="#6A562E"/>

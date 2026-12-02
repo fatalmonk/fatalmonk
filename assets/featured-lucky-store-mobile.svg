@@ -4,8 +4,8 @@
   <rect x="0" y="0" width="320" height="108" fill="#191B1E"/>
   <rect x="0" y="0" width="88" height="108" fill="#222224"/>
   <path d="M16 27H304 M16 80H304" fill="none" stroke="#4B4330" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
-  <text x="16" y="21" text-anchor="start" fill="#F0C444" font-family="ui-monospace, monospace" font-size="13">PRODUCT TO COUNTER</text>
-  <text x="16" y="97" text-anchor="start" fill="#E2C67F" font-family="ui-monospace, monospace" font-size="12">CATALOGUE / INVENTORY / POS</text>
+  <text x="16" y="21" text-anchor="start" fill="#F0C444" font-family="ui-monospace, monospace" font-size="16">PRODUCT TO COUNTER</text>
+  <text x="16" y="97" text-anchor="start" fill="#E2C67F" font-family="ui-monospace, monospace" font-size="16">CATALOGUE / INVENTORY / POS</text>
   <rect x="79" y="36" width="11" height="11" rx="2" fill="#F0C444"/>
   <rect x="97" y="36" width="11" height="11" rx="2" fill="#A5853C"/>
   <rect x="115" y="36" width="11" height="11" rx="2" fill="#6A562E"/>
