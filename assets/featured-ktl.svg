@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="106" viewBox="0 0 960 106" role="img" aria-labelledby="title desc">
+  <title id="title">Factory to data</title>
+  <desc id="desc">A garment cutting-pattern seam and registration marks illustrate production detail, not measured data.</desc>
+  <rect x="0" y="0" width="960" height="106" fill="#171F2B"/>
+  <path d="M593 25H947" stroke="#3D5064" stroke-dasharray="4 6"/>
+  <path d="M593 39H947" stroke="#3D5064" stroke-dasharray="4 6"/>
+  <path d="M593 53H947" stroke="#3D5064" stroke-dasharray="4 6"/>
+  <path d="M593 67H947" stroke="#3D5064" stroke-dasharray="4 6"/>
+  <path d="M593 81H947" stroke="#3D5064" stroke-dasharray="4 6"/>
+  <g transform="translate(631 53) scale(1.22)">
+  <path d="M-24 -23H6L45 -7H91V21H37L-2 5H-24Z" fill="#2B3A4B" stroke="#A6BED6" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M-17 -3H0 M48 13H86" stroke="#A6BED6" stroke-dasharray="4 4"/>
+  <g fill="#A6BED6"><circle cx="6" cy="-23" r="2"/><circle cx="45" cy="-7" r="2"/><circle cx="91" cy="21" r="2"/></g>
+  </g>
+  <text x="16" y="29" text-anchor="start" fill="#A6BED6" font-family="ui-monospace, monospace" font-size="15">FACTORY TO DATA</text>
+  <text x="16" y="90" text-anchor="start" fill="#B7C9DB" font-family="ui-monospace, monospace" font-size="13">GARMENT PRODUCTION</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="150" viewBox="0 0 960 150" role="img" aria-labelledby="title desc">
+  <title id="title">Product to counter</title>
+  <desc id="desc">Catalogue blocks and a point-of-sale receipt show the connection between product inventory and checkout.</desc>
+  <rect x="0" y="0" width="960" height="150" fill="#191B1E"/>
+  <rect x="0" y="0" width="266" height="150" fill="#222224"/>
+  <path d="M16 27H944 M16 122H944" fill="none" stroke="#4B4330" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="16" y="22" text-anchor="start" fill="#F0C444" font-family="ui-monospace, monospace" font-size="15">PRODUCT TO COUNTER</text>
+  <text x="16" y="139" text-anchor="start" fill="#E2C67F" font-family="ui-monospace, monospace" font-size="13">CATALOGUE / INVENTORY / POS</text>
+  <rect x="459" y="51" width="17" height="17" rx="2" fill="#F0C444"/>
+  <rect x="485" y="51" width="17" height="17" rx="2" fill="#A5853C"/>
+  <rect x="511" y="51" width="17" height="17" rx="2" fill="#6A562E"/>
+  <rect x="537" y="51" width="17" height="17" rx="2" fill="#353025" stroke="#F0C444"/>
+  <rect x="459" y="77" width="17" height="17" rx="2" fill="#F0C444"/>
+  <rect x="485" y="77" width="17" height="17" rx="2" fill="#A5853C"/>
+  <rect x="511" y="77" width="17" height="17" rx="2" fill="#6A562E"/>
+  <rect x="537" y="77" width="17" height="17" rx="2" fill="#353025" stroke="#F0C444"/>
+  <path d="M567 74h29m-7-5 7 5-7 5" fill="none" stroke="#F0C444" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="610" y="43" width="52" height="63" rx="3" fill="#F0C444"/>
+  <path d="M617 51h38" fill="none" stroke="#6A562E" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M616 69v13" fill="none" stroke="#191B1E" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M620.56 69v13" fill="none" stroke="#191B1E" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M625.11 69v13" fill="none" stroke="#191B1E" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M629.67 69v13" fill="none" stroke="#191B1E" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M634.22 69v13" fill="none" stroke="#191B1E" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M638.78 69v13" fill="none" stroke="#191B1E" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M643.33 69v13" fill="none" stroke="#191B1E" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M647.89 69v13" fill="none" stroke="#191B1E" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M652.44 69v13" fill="none" stroke="#191B1E" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M682 59h34" fill="none" stroke="#A5853C" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M682 74h46" fill="none" stroke="#A5853C" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M682 89h58" fill="none" stroke="#A5853C" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

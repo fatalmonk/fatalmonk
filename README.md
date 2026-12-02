@@ -6,11 +6,7 @@
   </picture>
 </p>
 
-### Where operations meet product design.
-
-I'm a **business operator and product builder** based in Chittagong, Bangladesh. My work connects retail, ready-made garment manufacturing, and software—turning day-to-day operational problems into more useful digital experiences.
-
-**What matters to me:** clear interfaces, dependable systems, measurable improvements, and a little football along the way.
+I build software for shops and factories in Chittagong.
 
 [Current work](#01--current-work) · [Design projects](#02--design--side-projects) · [Tools](#03--tools--practice) · [Elsewhere](#04--elsewhere)
 
@@ -18,30 +14,46 @@ I'm a **business operator and product builder** based in Chittagong, Bangladesh.
 
 ## 01 / Current work
 
-### [Lucky Store](https://luckystore1947.com) — Retail, rebuilt
+<p align="center">
+  <picture>
+    <source media="(max-width: 620px)" srcset="./assets/featured-lucky-store-mobile.svg" />
+    <img src="./assets/featured-lucky-store.svg" width="960" alt="Catalogue tiles flow into a receipt, connecting product inventory to point of sale." />
+  </picture>
+</p>
 
-A neighbourhood retail business with a growing digital storefront and operating toolkit. I'm working across the shopping experience and the less-visible systems behind it: catalogues, inventory, point of sale, and operational workflows.
+### Lucky Store
 
-**Explore:** [Live storefront](https://luckystore1947.com) · [POS and storefront code](https://github.com/fatalmonk/luckystorePOS)
+The online shop, and the catalogue, inventory and point of sale behind it.
 
-### [Kattali Textile Limited](https://www.ktlbd.com/) — Manufacturing meets information
+[Live storefront](https://luckystore1947.com) · [POS and storefront code](https://github.com/fatalmonk/luckystorePOS)
 
-A ready-made garment manufacturer. My work includes its company website and exploring how production data can be made clearer and more useful for factory decisions.
+<p align="center">
+  <picture>
+    <source media="(max-width: 620px)" srcset="./assets/featured-ktl-mobile.svg" />
+    <img src="./assets/featured-ktl.svg" width="960" alt="An illustrated garment seam and registration marks represent factory production data." />
+  </picture>
+</p>
 
-**Explore:** [Company website](https://www.ktlbd.com/) · [Website code](https://github.com/fatalmonk/ktlbdOnline) · [Production analysis](https://github.com/fatalmonk/KTL-Production-Analysis)
+### Kattali Textile Limited
 
-### StitchOS — Factory-floor visibility
+A public company site and production analysis for a garment manufacturer.
 
-An in-development garment manufacturing execution system exploring RFID-assisted tracking, work-in-progress visibility, and traceable factory events.
+[Company site](https://www.ktlbd.com/) · [Website code](https://github.com/fatalmonk/ktlbdOnline) · [Production analysis](https://github.com/fatalmonk/KTL-Production-Analysis)
+
+### StitchOS
+
+StitchOS is an event-sourced manufacturing intelligence platform that transforms factory-floor observations into validated production evidence, real-time traceability, and actionable operational insights.
 
 **Status:** In development · Private codebase
 
 <p align="center">
   <picture>
-    <source media="(max-width: 620px)" srcset="./assets/terminal-mobile.svg" />
-    <img src="./assets/terminal.svg" width="960" alt="Current work across Lucky Store, KTL, StitchOS in development, and software engineering." />
+    <source media="(max-width: 620px)" srcset="./assets/featured-stitchos-mobile.svg" />
+    <img src="./assets/featured-stitchos.svg" width="960" alt="Conceptual workflow: an RFID scan becomes a production event that helps track work in progress." />
   </picture>
 </p>
+
+<sub>Conceptual workflow</sub>
 
 ---
 
@@ -77,6 +89,13 @@ An Islamic puzzle project with an enquiry-only shop experience taking shape.
 ---
 
 ## 03 / Tools & practice
+
+<p align="center">
+  <picture>
+    <source media="(max-width: 620px)" srcset="./assets/terminal-mobile.svg" />
+    <img src="./assets/terminal.svg" width="960" alt="Current work across Lucky Store, KTL, StitchOS in development, and software engineering." />
+  </picture>
+</p>
 
 <p align="center">
   <picture>

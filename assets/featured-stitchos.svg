@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="116" viewBox="0 0 960 116" role="img" aria-labelledby="title desc">
+  <title id="title">Conceptual StitchOS workflow</title>
+  <desc id="desc">An RFID scan becomes a production event that helps track work in progress. This is a concept, not a live system diagram.</desc>
+  <rect x="0.5" y="0.5" width="959" height="115" fill="#17231F" stroke="#364E46"/>
+  <path d="M199 44H453" fill="none" stroke="#678E80" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M323 40l5 4-5 4" fill="none" stroke="#9ACBB6" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M507 44H761" fill="none" stroke="#678E80" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M631 40l5 4-5 4" fill="none" stroke="#9ACBB6" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+  <g transform="translate(172 44)">
+  <path d="M-17 -7L-7 -17H12V13H-17Z" fill="none" stroke="#9ACBB6" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="-8" cy="-8" r="2" fill="#9ACBB6"/>
+  <path d="M16 -14Q24 -2 16 9M20 -17Q30 -2 20 12" fill="none" stroke="#9ACBB6" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(480 44)">
+  <rect x="-15" y="-15" width="30" height="29" rx="3" fill="none" stroke="#9ACBB6"/>
+  <circle cx="-8" cy="-7" r="1.5" fill="#9ACBB6"/>
+  <path d="M-2 -7h10" fill="none" stroke="#9ACBB6" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="-8" cy="0" r="1.5" fill="#9ACBB6"/>
+  <path d="M-2 0h10" fill="none" stroke="#9ACBB6" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="-8" cy="7" r="1.5" fill="#9ACBB6"/>
+  <path d="M-2 7h10" fill="none" stroke="#9ACBB6" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(788 44)">
+  <rect x="-15" y="-12" width="8" height="22" fill="none" stroke="#9ACBB6"/>
+  <path d="M-13 4h4" fill="none" stroke="#9ACBB6" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="-4" y="-12" width="8" height="22" fill="#315149" stroke="#9ACBB6"/>
+  <path d="M-2 4h4" fill="none" stroke="#9ACBB6" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="7" y="-12" width="8" height="22" fill="none" stroke="#9ACBB6"/>
+  <path d="M9 4h4" fill="none" stroke="#9ACBB6" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <text x="172" y="90" text-anchor="middle" fill="#9ACBB6" font-family="system-ui, sans-serif" font-size="16" font-weight="600">RFID scan</text>
+  <text x="480" y="90" text-anchor="middle" fill="#9ACBB6" font-family="system-ui, sans-serif" font-size="16" font-weight="600">Production event</text>
+  <text x="788" y="90" text-anchor="middle" fill="#9ACBB6" font-family="system-ui, sans-serif" font-size="16" font-weight="600">Work in progress</text>
+</svg>
