@@ -82,7 +82,7 @@ An Islamic puzzle project with an enquiry-only shop experience taking shape.
 <sub>Selected work includes active builds and experiments. Not every feature or deployment is production-ready.</sub>
 
 <p>
-  <img src="./assets/pillars-compact.svg" width="640" alt="" />
+  <img src="./assets/pillars-compact.svg" width="640" alt="Football tactics pitch, code brackets, and garment seam" />
 </p>
 
 **Football** · Identity, movement, play  
