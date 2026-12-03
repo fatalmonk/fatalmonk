@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="82" viewBox="0 0 320 82" role="img" aria-labelledby="title desc">
+  <title id="title">Factory to data</title>
+  <desc id="desc">A garment cutting-pattern seam and registration marks illustrate production detail, not measured data.</desc>
+  <defs>
+    <linearGradient id="panel-face" x1="0" y1="0" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#243143"/>
+      <stop offset="1" stop-color="#141D29"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="1.5" width="319" height="80" rx="7" fill="#0E1520"/>
+  <rect x="0.5" y="0.5" width="319" height="79.5" rx="7" fill="url(#panel-face)" stroke="#3A495D"/>
+  <path d="M8 2.5H312" fill="none" stroke="#9EB5CE" stroke-opacity=".23" stroke-linecap="round"/>
+  <path d="M156 13H307" stroke="#68839A" stroke-opacity=".44" stroke-dasharray="4 6"/>
+  <path d="M156 27H307" stroke="#68839A" stroke-opacity=".44" stroke-dasharray="4 6"/>
+  <path d="M156 41H307" stroke="#68839A" stroke-opacity=".44" stroke-dasharray="4 6"/>
+  <path d="M156 55H307" stroke="#68839A" stroke-opacity=".44" stroke-dasharray="4 6"/>
+  <path d="M198 69H307" stroke="#68839A" stroke-opacity=".44" stroke-dasharray="4 6"/>
+  <g transform="translate(199 41) scale(0.8)">
+  <path d="M-24 -23H6L45 -7H91V21H37L-2 5H-24Z" transform="translate(1.8 2.6)" fill="#0C131C" fill-opacity=".85"/>
+  <path d="M-24 -23H6L45 -7H91V21H37L-2 5H-24Z" fill="#304255" stroke="#A6BED6" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M-21 -20H5L44 -4H87" fill="none" stroke="#D1DFED" stroke-opacity=".24" stroke-linecap="round"/>
+  <path d="M-17 -3H0 M48 13H86" stroke="#A6BED6" stroke-dasharray="4 4"/>
+  <g fill="#A6BED6"><circle cx="6" cy="-23" r="2"/><circle cx="45" cy="-7" r="2"/><circle cx="91" cy="21" r="2"/></g>
+  </g>
+  <text x="16" y="24" text-anchor="start" fill="#A6BED6" font-family="ui-monospace, monospace" font-size="16">FACTORY TO DATA</text>
+  <text x="16" y="72" text-anchor="start" fill="#B7C9DB" font-family="ui-monospace, monospace" font-size="16">GARMENT PRODUCTION</text>
+</svg>

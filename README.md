@@ -6,11 +6,7 @@
   </picture>
 </p>
 
-### Where operations meet product design.
-
-I'm a **business operator and product builder** based in Chittagong, Bangladesh. My work connects retail, ready-made garment manufacturing, and software—turning day-to-day operational problems into more useful digital experiences.
-
-**What matters to me:** clear interfaces, dependable systems, measurable improvements, and a little football along the way.
+I’m a business leader and product builder in Chittagong, Bangladesh. I work across retail and garment manufacturing, building software for day-to-day operations.
 
 [Current work](#01--current-work) · [Design projects](#02--design--side-projects) · [Tools](#03--tools--practice) · [Elsewhere](#04--elsewhere)
 
@@ -18,30 +14,48 @@ I'm a **business operator and product builder** based in Chittagong, Bangladesh.
 
 ## 01 / Current work
 
-### [Lucky Store](https://luckystore1947.com) — Retail, rebuilt
-
-A neighbourhood retail business with a growing digital storefront and operating toolkit. I'm working across the shopping experience and the less-visible systems behind it: catalogues, inventory, point of sale, and operational workflows.
-
-**Explore:** [Live storefront](https://luckystore1947.com) · [POS and storefront code](https://github.com/fatalmonk/luckystorePOS)
-
-### [Kattali Textile Limited](https://www.ktlbd.com/) — Manufacturing meets information
-
-A ready-made garment manufacturer. My work includes its company website and exploring how production data can be made clearer and more useful for factory decisions.
-
-**Explore:** [Company website](https://www.ktlbd.com/) · [Website code](https://github.com/fatalmonk/ktlbdOnline) · [Production analysis](https://github.com/fatalmonk/KTL-Production-Analysis)
-
-### StitchOS — Factory-floor visibility
-
-An in-development garment manufacturing execution system exploring RFID-assisted tracking, work-in-progress visibility, and traceable factory events.
-
-**Status:** In development · Private codebase
-
-<p align="center">
+<p>
   <picture>
-    <source media="(max-width: 620px)" srcset="./assets/terminal-mobile.svg" />
-    <img src="./assets/terminal.svg" width="960" alt="Current work across Lucky Store, KTL, StitchOS in development, and software engineering." />
+    <source media="(max-width: 700px)" srcset="./assets/folio-lucky-store-mobile.svg" />
+    <img align="left" src="./assets/folio-lucky-store.svg" alt="Catalogue tiles flow into a receipt, connecting product inventory to point of sale." />
   </picture>
 </p>
+
+### Lucky Store
+
+Lucky Store brings neighbourhood grocery retail in Chittagong online through a digital storefront and local delivery. I build the systems behind the shopping experience, from the product catalogue and stock visibility to in-store checkout.  
+[Live storefront](https://luckystore1947.com) · [POS and storefront code](https://github.com/fatalmonk/luckystorePOS)
+
+<br clear="all" />
+
+<p>
+  <picture>
+    <source media="(max-width: 700px)" srcset="./assets/folio-ktl-mobile.svg" />
+    <img align="left" src="./assets/folio-ktl.svg" alt="An illustrated garment seam and registration marks represent factory production data." />
+  </picture>
+</p>
+
+### Kattali Textile Limited
+
+KTL is a Bangladeshi ready-made garment manufacturer and exporter. My work spans its public website and production analytics that make factory output and efficiency easier to assess.  
+[Company site](https://www.ktlbd.com/) · [Website code](https://github.com/fatalmonk/ktlbdOnline) · [Production analysis](https://github.com/fatalmonk/KTL-Production-Analysis)
+
+<br clear="all" />
+
+<p>
+  <picture>
+    <source media="(max-width: 700px)" srcset="./assets/folio-stitchos-mobile.svg" />
+    <img align="left" src="./assets/folio-stitchos.svg" alt="Conceptual workflow: an RFID scan becomes a production event that helps track work in progress." />
+  </picture>
+</p>
+
+### StitchOS
+
+StitchOS is an event-sourced manufacturing intelligence platform that transforms factory-floor observations into validated production evidence, real-time traceability, and actionable operational insights.  
+**Status:** In development · Private codebase  
+<sub>Conceptual workflow</sub>
+
+<br clear="all" />
 
 ---
 
@@ -67,12 +81,13 @@ An Islamic puzzle project with an enquiry-only shop experience taking shape.
 
 <sub>Selected work includes active builds and experiments. Not every feature or deployment is production-ready.</sub>
 
-<p align="center">
-  <picture>
-    <source media="(max-width: 620px)" srcset="./assets/pillars-strip-mobile.svg" />
-    <img src="./assets/pillars-strip.svg" width="960" alt="Three interests: football culture, software systems, and garment production." />
-  </picture>
+<p>
+  <img src="./assets/pillars-compact.svg" width="640" alt="Football tactics pitch, code brackets, and garment seam" />
 </p>
+
+**Football** · Identity, movement, play  
+**Software** · Tools that actually work  
+**Production** · Garments and operations
 
 ---
 
@@ -80,10 +95,22 @@ An Islamic puzzle project with an enquiry-only shop experience taking shape.
 
 <p align="center">
   <picture>
+    <source media="(max-width: 620px)" srcset="./assets/terminal-mobile.svg" />
+    <img src="./assets/terminal.svg" width="960" alt="Current work across Lucky Store, KTL, StitchOS in development, and software engineering." />
+  </picture>
+</p>
+
+<details>
+<summary>Technology stack illustration</summary>
+
+<p align="center">
+  <picture>
     <source media="(max-width: 620px)" srcset="./assets/technology-stack-mobile.svg" />
     <img src="./assets/technology-stack.svg" width="960" alt="Three technology stacks: interfaces, services, and data and edge." />
   </picture>
 </p>
+
+</details>
 
 **Languages & interfaces**
 

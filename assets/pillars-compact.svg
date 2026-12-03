@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="94" viewBox="0 0 640 94" role="img" aria-labelledby="title desc">
+  <title id="title">Football, software and production</title>
+  <desc id="desc">A tactics pitch, paired code brackets, and a garment seam set into one navy surface.</desc>
+  <defs>
+    <linearGradient id="base" x2="0" y2="1"><stop stop-color="#1D334D"/><stop offset="1" stop-color="#0B192A"/></linearGradient>
+    <linearGradient id="tile" x2="0" y2="1"><stop stop-color="#294560"/><stop offset="1" stop-color="#142C46"/></linearGradient>
+  </defs>
+  <rect x="1" y="4" width="638" height="89" rx="12" fill="#081321"/>
+  <rect x="1" y="1" width="638" height="89" rx="12" fill="url(#base)" stroke="#314C65"/>
+  <path d="M13 3.5H627" stroke="#9BB7D3" stroke-opacity=".33" stroke-linecap="round"/>
+  <path d="M213.5 23V68M426.5 23V68" stroke="#4C6882" stroke-opacity=".6"/>
+  <g fill="url(#tile)" stroke="#6588A8">
+    <rect x="65" y="15" width="82" height="62" rx="9"/><rect x="279" y="15" width="82" height="62" rx="9"/><rect x="493" y="15" width="82" height="62" rx="9"/>
+  </g>
+  <g fill="none" stroke="#CEE2F5" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="84" y="32" width="44" height="28" rx="2"/><path d="M106 32v28M84 40h8v12h-8m44-12h-8v12h8"/><circle cx="106" cy="46" r="5"/>
+    <path d="m311 36-12 10 12 10m18-20 12 10-12 10m-5-24-8 28"/>
+    <path d="M513 33h18l13 11h12v15h-19l-13-11h-11z"/><path d="M515 40h13l13 11h13" stroke-dasharray="3 4"/>
+  </g>
+</svg>
