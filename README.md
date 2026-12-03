@@ -14,46 +14,48 @@ I’m a business leader and product builder in Chittagong, Bangladesh. I work ac
 
 ## 01 / Current work
 
-<p align="center">
+<p>
   <picture>
-    <source media="(max-width: 620px)" srcset="./assets/featured-lucky-store-mobile.svg" />
-    <img src="./assets/featured-lucky-store.svg" width="960" alt="Catalogue tiles flow into a receipt, connecting product inventory to point of sale." />
+    <source media="(max-width: 700px)" srcset="./assets/folio-lucky-store-mobile.svg" />
+    <img align="left" src="./assets/folio-lucky-store.svg" alt="Catalogue tiles flow into a receipt, connecting product inventory to point of sale." />
   </picture>
 </p>
 
 ### Lucky Store
 
-Lucky Store brings neighbourhood grocery retail in Chittagong online through a digital storefront and local delivery. I build the systems behind the shopping experience, from the product catalogue and stock visibility to in-store checkout.
-
+Lucky Store brings neighbourhood grocery retail in Chittagong online through a digital storefront and local delivery. I build the systems behind the shopping experience, from the product catalogue and stock visibility to in-store checkout.  
 [Live storefront](https://luckystore1947.com) · [POS and storefront code](https://github.com/fatalmonk/luckystorePOS)
 
-<p align="center">
+<br clear="all" />
+
+<p>
   <picture>
-    <source media="(max-width: 620px)" srcset="./assets/featured-ktl-mobile.svg" />
-    <img src="./assets/featured-ktl.svg" width="960" alt="An illustrated garment seam and registration marks represent factory production data." />
+    <source media="(max-width: 700px)" srcset="./assets/folio-ktl-mobile.svg" />
+    <img align="left" src="./assets/folio-ktl.svg" alt="An illustrated garment seam and registration marks represent factory production data." />
   </picture>
 </p>
 
 ### Kattali Textile Limited
 
-KTL is a Bangladeshi ready-made garment manufacturer and exporter. My work spans its public website and production analytics that make factory output and efficiency easier to assess.
-
+KTL is a Bangladeshi ready-made garment manufacturer and exporter. My work spans its public website and production analytics that make factory output and efficiency easier to assess.  
 [Company site](https://www.ktlbd.com/) · [Website code](https://github.com/fatalmonk/ktlbdOnline) · [Production analysis](https://github.com/fatalmonk/KTL-Production-Analysis)
 
-### StitchOS
+<br clear="all" />
 
-StitchOS is an event-sourced manufacturing intelligence platform that transforms factory-floor observations into validated production evidence, real-time traceability, and actionable operational insights.
-
-**Status:** In development · Private codebase
-
-<p align="center">
+<p>
   <picture>
-    <source media="(max-width: 620px)" srcset="./assets/featured-stitchos-mobile.svg" />
-    <img src="./assets/featured-stitchos.svg" width="960" alt="Conceptual workflow: an RFID scan becomes a production event that helps track work in progress." />
+    <source media="(max-width: 700px)" srcset="./assets/folio-stitchos-mobile.svg" />
+    <img align="left" src="./assets/folio-stitchos.svg" alt="Conceptual workflow: an RFID scan becomes a production event that helps track work in progress." />
   </picture>
 </p>
 
+### StitchOS
+
+StitchOS is an event-sourced manufacturing intelligence platform that transforms factory-floor observations into validated production evidence, real-time traceability, and actionable operational insights.  
+**Status:** In development · Private codebase  
 <sub>Conceptual workflow</sub>
+
+<br clear="all" />
 
 ---
 
@@ -79,12 +81,13 @@ An Islamic puzzle project with an enquiry-only shop experience taking shape.
 
 <sub>Selected work includes active builds and experiments. Not every feature or deployment is production-ready.</sub>
 
-<p align="center">
-  <picture>
-    <source media="(max-width: 620px)" srcset="./assets/pillars-strip-mobile.svg" />
-    <img src="./assets/pillars-strip.svg" width="960" alt="Three interests: football culture, software systems, and garment production." />
-  </picture>
+<p>
+  <img src="./assets/pillars-compact.svg" width="640" alt="" />
 </p>
+
+**Football** · Identity, movement, play  
+**Software** · Tools that actually work  
+**Production** · Garments and operations
 
 ---
 

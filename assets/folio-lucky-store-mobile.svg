@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="238.5" viewBox="0 0 320 106" role="img" aria-labelledby="title desc">
+  <title id="title">Product to counter</title>
+  <desc id="desc">Catalogue blocks and a point-of-sale receipt show the connection between product inventory and checkout.</desc>
+  <defs><linearGradient id="face" x2="0" y2="1"><stop stop-color="#24272B"/><stop offset="1" stop-color="#15171A"/></linearGradient></defs>
+  <rect x=".5" y="2.5" width="319" height="103" rx="7" fill="#0E1013"/>
+  <rect x=".5" y=".5" width="319" height="103" rx="7" fill="url(#face)" stroke="#34383D"/>
+  <path d="M8 2.5H312" stroke="#F0C444" stroke-opacity=".24" stroke-linecap="round"/>
+  <text x="15" y="20" text-anchor="start" fill="#F0C444" font-family="system-ui, sans-serif" font-size="18" font-weight="650">Product to counter</text>
+  <g transform="translate(0 -2)">
+  <rect x="79" y="36" width="11" height="11" rx="2" fill="#F0C444"/>
+  <path d="M81 37h7" fill="none" stroke="#FFF0BE" stroke-opacity=".34" stroke-linecap="round"/>
+  <rect x="97" y="36" width="11" height="11" rx="2" fill="#A5853C"/>
+  <path d="M99 37h7" fill="none" stroke="#FFF0BE" stroke-opacity=".19" stroke-linecap="round"/>
+  <rect x="115" y="36" width="11" height="11" rx="2" fill="#6A562E"/>
+  <path d="M117 37h7" fill="none" stroke="#FFF0BE" stroke-opacity=".19" stroke-linecap="round"/>
+  <rect x="133" y="36" width="11" height="11" rx="2" fill="#353025" stroke="#F0C444"/>
+  <path d="M135 37h7" fill="none" stroke="#FFF0BE" stroke-opacity=".19" stroke-linecap="round"/>
+  <rect x="79" y="54" width="11" height="11" rx="2" fill="#F0C444"/>
+  <path d="M81 55h7" fill="none" stroke="#FFF0BE" stroke-opacity=".34" stroke-linecap="round"/>
+  <rect x="97" y="54" width="11" height="11" rx="2" fill="#A5853C"/>
+  <path d="M99 55h7" fill="none" stroke="#FFF0BE" stroke-opacity=".19" stroke-linecap="round"/>
+  <rect x="115" y="54" width="11" height="11" rx="2" fill="#6A562E"/>
+  <path d="M117 55h7" fill="none" stroke="#FFF0BE" stroke-opacity=".19" stroke-linecap="round"/>
+  <rect x="133" y="54" width="11" height="11" rx="2" fill="#353025" stroke="#F0C444"/>
+  <path d="M135 55h7" fill="none" stroke="#FFF0BE" stroke-opacity=".19" stroke-linecap="round"/>
+  <path d="M155 51h29m-7-5 7 5-7 5" fill="none" stroke="#F0C444" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="200" y="34" width="35" height="42" rx="3" fill="#100F0B" opacity=".65"/>
+  <rect x="198" y="31" width="35" height="42" rx="3" fill="#F0C444"/>
+  <path d="M202 32.5h27" fill="none" stroke="#FFF0BE" stroke-opacity=".51" stroke-linecap="round"/>
+  <path d="M205 39h21" fill="none" stroke="#6A562E" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M204 46v13" fill="none" stroke="#191B1E" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M206.67 46v13" fill="none" stroke="#191B1E" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M209.33 46v13" fill="none" stroke="#191B1E" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M212 46v13" fill="none" stroke="#191B1E" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M214.67 46v13" fill="none" stroke="#191B1E" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M217.33 46v13" fill="none" stroke="#191B1E" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M220 46v13" fill="none" stroke="#191B1E" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M222.67 46v13" fill="none" stroke="#191B1E" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M225.33 46v13" fill="none" stroke="#191B1E" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <text x="15" y="94" text-anchor="start" fill="#E2C67F" font-family="system-ui, sans-serif" font-size="18" font-weight="500">Catalogue / inventory / POS</text>
+</svg>

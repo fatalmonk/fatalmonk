@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="220" viewBox="0 0 240 220" role="img" aria-labelledby="title desc">
+  <title id="title">Conceptual StitchOS workflow</title>
+  <desc id="desc">An RFID scan becomes a production event that helps track work in progress. This is a concept, not a live system diagram.</desc>
+  <defs><linearGradient id="face" x2="0" y2="1"><stop stop-color="#23342E"/><stop offset="1" stop-color="#131F1B"/></linearGradient></defs>
+  <rect x=".5" y="2.5" width="239" height="146" rx="7" fill="#0D1814"/>
+  <rect x=".5" y=".5" width="239" height="146" rx="7" fill="url(#face)" stroke="#3F594F"/>
+  <path d="M8 2.5H232" stroke="#9ACBB6" stroke-opacity=".24" stroke-linecap="round"/>
+  <g transform="translate(0 18)">
+  <path d="M67 38H99 M141 38H181" stroke="#678E80" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M81.0 35l4 3-4 3" fill="none" stroke="#9ACBB6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M159.0 35l4 3-4 3" fill="none" stroke="#9ACBB6" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(38 38)">
+  <path d="M-17 -7L-7 -17H12V13H-17Z" transform="translate(1.6 2)" fill="#0A1511" opacity=".65"/>
+  <path d="M-17 -7L-7 -17H12V13H-17Z" fill="#294438" stroke="#9ACBB6" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M-7 -15H9" fill="none" stroke="#CBEDDC" stroke-opacity=".36" stroke-linecap="round"/>
+  <circle cx="-8" cy="-8" r="2" fill="#9ACBB6"/>
+  <path d="M16 -14Q24 -2 16 9M20 -17Q30 -2 20 12" fill="none" stroke="#9ACBB6" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(120 38)">
+  <rect x="-13.5" y="-13" width="30" height="29" rx="3" fill="#0A1511" opacity=".66"/>
+  <rect x="-15" y="-15" width="30" height="29" rx="3" fill="#263E35" stroke="#9ACBB6"/>
+  <path d="M-11 -13H11" fill="none" stroke="#CBEDDC" stroke-opacity=".33" stroke-linecap="round"/>
+  <circle cx="-8" cy="-7" r="1.5" fill="#9ACBB6"/>
+  <path d="M-2 -7h10" fill="none" stroke="#9ACBB6" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="-8" cy="0" r="1.5" fill="#9ACBB6"/>
+  <path d="M-2 0h10" fill="none" stroke="#9ACBB6" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="-8" cy="7" r="1.5" fill="#9ACBB6"/>
+  <path d="M-2 7h10" fill="none" stroke="#9ACBB6" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(202 38)">
+  <rect x="-14" y="-10.5" width="8" height="22" fill="#0A1511" opacity=".65"/>
+  <rect x="-15" y="-12" width="8" height="22" fill="#263E35" stroke="#9ACBB6"/>
+  <path d="M-13.5 -10.5h5" fill="none" stroke="#CBEDDC" stroke-opacity=".32" stroke-linecap="round"/>
+  <path d="M-13 4h4" fill="none" stroke="#9ACBB6" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="-3" y="-10.5" width="8" height="22" fill="#0A1511" opacity=".65"/>
+  <rect x="-4" y="-12" width="8" height="22" fill="#315149" stroke="#9ACBB6"/>
+  <path d="M-2.5 -10.5h5" fill="none" stroke="#CBEDDC" stroke-opacity=".32" stroke-linecap="round"/>
+  <path d="M-2 4h4" fill="none" stroke="#9ACBB6" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="8" y="-10.5" width="8" height="22" fill="#0A1511" opacity=".65"/>
+  <rect x="7" y="-12" width="8" height="22" fill="#263E35" stroke="#9ACBB6"/>
+  <path d="M8.5 -10.5h5" fill="none" stroke="#CBEDDC" stroke-opacity=".32" stroke-linecap="round"/>
+  <path d="M9 4h4" fill="none" stroke="#9ACBB6" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <text x="38" y="76" text-anchor="middle" fill="#9ACBB6" font-family="system-ui, sans-serif" font-size="14" font-weight="650">RFID</text>
+  <text x="38" y="90" text-anchor="middle" fill="#9ACBB6" font-family="system-ui, sans-serif" font-size="14" font-weight="500">scan</text>
+  <text x="120" y="76" text-anchor="middle" fill="#9ACBB6" font-family="system-ui, sans-serif" font-size="14" font-weight="650">Production</text>
+  <text x="120" y="90" text-anchor="middle" fill="#9ACBB6" font-family="system-ui, sans-serif" font-size="14" font-weight="500">event</text>
+  <text x="202" y="76" text-anchor="middle" fill="#9ACBB6" font-family="system-ui, sans-serif" font-size="14" font-weight="650">Work in</text>
+  <text x="202" y="90" text-anchor="middle" fill="#9ACBB6" font-family="system-ui, sans-serif" font-size="14" font-weight="500">progress</text>
+  </g>
+</svg>
